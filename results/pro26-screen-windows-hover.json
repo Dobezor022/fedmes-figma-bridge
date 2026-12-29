@@ -1,16 +1,12 @@
 {
   "version": 1,
   "jobId": "pro26-screen-windows-hover",
-  "status": "completed",
+  "status": "failed",
   "command": "compose_screen",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 427,
-  "completedAt": "2026-09-19T12:59:03.227Z",
-  "output": {
-    "id": "26:7694",
-    "name": "FedMes Remote / FedMes 2026 / Windows / Hover and Focus",
-    "instances": 11
-  }
+  "completedAt": "2026-12-29T09:28:16.986Z",
+  "error": "    at bridgeComposeScreen (PLUGIN_0_SOURCE:1083:29)\n"
 }
