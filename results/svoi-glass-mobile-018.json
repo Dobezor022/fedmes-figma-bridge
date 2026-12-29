@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-mobile-018",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 846,
+  "completedAt": "2026-12-29T09:49:56.246Z",
+  "output": {
+    "id": "3:131",
+    "name": "Svoi/Mobile/Composer/Idle",
+    "existed": false
+  }
+}
