@@ -3,13 +3,13 @@
   "jobId": "phase6-sync-indicator",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 101,
-  "completedAt": "2026-09-19T12:08:30.530Z",
+  "completedAt": "2026-12-29T09:14:02.875Z",
   "output": {
-    "id": "24:4529",
+    "id": "2:4704",
     "name": "Feedback/SyncIndicator",
     "existed": false,
     "variants": 8
