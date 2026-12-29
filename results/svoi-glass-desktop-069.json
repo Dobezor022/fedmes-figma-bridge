@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-desktop-069",
+  "status": "completed",
+  "command": "compose_screen",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 993,
+  "completedAt": "2026-12-29T09:59:05.693Z",
+  "output": {
+    "id": "3:5561",
+    "name": "FedMes Remote / Свои / Windows / Light / 03 · Групповой звонок",
+    "instances": 8
+  }
+}
