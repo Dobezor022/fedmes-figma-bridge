@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-hygiene-mobile-052",
+  "status": "completed",
+  "command": "compose_screen",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 1049,
+  "completedAt": "2026-12-29T10:02:02.222Z",
+  "output": {
+    "id": "3:6876",
+    "name": "FedMes Remote / Свои / Android / 08 · Начало общего звонка",
+    "instances": 9
+  }
+}
