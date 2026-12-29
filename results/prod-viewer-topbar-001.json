@@ -3,13 +3,13 @@
   "jobId": "prod-viewer-topbar-001",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 25,
-  "completedAt": "2026-09-19T11:58:08.371Z",
+  "completedAt": "2026-12-29T09:10:37.148Z",
   "output": {
-    "id": "24:2315",
+    "id": "2:2491",
     "name": "Viewer/TopBar",
     "existed": false,
     "variants": 2
