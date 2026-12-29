@@ -1,0 +1,1067 @@
+{
+  "version": 1,
+  "jobId": "svoi-20261229-final-both-themes",
+  "status": "completed",
+  "command": "inventory",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 819,
+  "completedAt": "2026-12-29T09:44:31.464Z",
+  "output": {
+    "fileKey": null,
+    "pages": [
+      {
+        "id": "0:1",
+        "name": "Page 1"
+      },
+      {
+        "id": "2:12972",
+        "name": "00 Design System"
+      },
+      {
+        "id": "2:12973",
+        "name": "01 Product Screens"
+      }
+    ],
+    "summary": {
+      "componentNodesTotal": 105,
+      "topLevelComponentsTotal": 105,
+      "componentSetsTotal": 0,
+      "fedmes26TopLevel": 0,
+      "callTopLevel": 0,
+      "desktopCallTopLevel": 0,
+      "tabletCallTopLevel": 0,
+      "productScreensTotal": 25,
+      "androidCallScreens": 6
+    },
+    "components": [
+      {
+        "id": "2:12975",
+        "name": "Svoi/Brand/Identity",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:12982",
+        "name": "Svoi/Brand/Palette",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13008",
+        "name": "Svoi/Brand/Type",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13015",
+        "name": "Svoi/Rules/Identity",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13020",
+        "name": "Svoi/Rules/Chat",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13025",
+        "name": "Svoi/Rules/Call",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13086",
+        "name": "Svoi/Mobile/System/Status",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13096",
+        "name": "Svoi/Mobile/System/Gesture",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13109",
+        "name": "Svoi/Mobile/Type/Section",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13124",
+        "name": "Svoi/Mobile/Type/Note",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13239",
+        "name": "Svoi/Mobile/Button/Primary",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13242",
+        "name": "Svoi/Mobile/Button/Secondary",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13294",
+        "name": "Svoi/Mobile/Type/Intro",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14566",
+        "name": "Svoi/Light/Mobile/System/Status",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14576",
+        "name": "Svoi/Light/Mobile/System/Gesture",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14588",
+        "name": "Svoi/Light/Mobile/Type/Section",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14602",
+        "name": "Svoi/Light/Mobile/Type/Note",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14715",
+        "name": "Svoi/Light/Mobile/Button/Primary",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14718",
+        "name": "Svoi/Light/Mobile/Button/Secondary",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14768",
+        "name": "Svoi/Light/Mobile/Type/Intro",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13099",
+        "name": "Svoi/Mobile/Header/Brand",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13112",
+        "name": "Svoi/Mobile/Header/Detail",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13157",
+        "name": "Svoi/Mobile/Nav/Chats",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13164",
+        "name": "Svoi/Mobile/Nav/Calls",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13171",
+        "name": "Svoi/Mobile/Nav/People",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14578",
+        "name": "Svoi/Light/Mobile/Header/Brand",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14591",
+        "name": "Svoi/Light/Mobile/Header/Detail",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14634",
+        "name": "Svoi/Light/Mobile/Nav/Chats",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14641",
+        "name": "Svoi/Light/Mobile/Nav/Calls",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14648",
+        "name": "Svoi/Light/Mobile/Nav/People",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13120",
+        "name": "Svoi/Mobile/Type/Date",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13178",
+        "name": "Svoi/Mobile/Event/Call",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13185",
+        "name": "Svoi/Mobile/Message/Incoming",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13189",
+        "name": "Svoi/Mobile/Message/Outgoing",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13192",
+        "name": "Svoi/Mobile/Message/Voice",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14598",
+        "name": "Svoi/Light/Mobile/Type/Date",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14655",
+        "name": "Svoi/Light/Mobile/Event/Call",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14662",
+        "name": "Svoi/Light/Mobile/Message/Incoming",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14666",
+        "name": "Svoi/Light/Mobile/Message/Outgoing",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14669",
+        "name": "Svoi/Light/Mobile/Message/Voice",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13127",
+        "name": "Svoi/Mobile/Hero/Circle",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13139",
+        "name": "Svoi/Mobile/Row/Online",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13148",
+        "name": "Svoi/Mobile/Row/Offline",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14604",
+        "name": "Svoi/Light/Mobile/Hero/Circle",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14616",
+        "name": "Svoi/Light/Mobile/Row/Online",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14625",
+        "name": "Svoi/Light/Mobile/Row/Offline",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13222",
+        "name": "Svoi/Mobile/Composer/Idle",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13231",
+        "name": "Svoi/Mobile/Composer/Recording",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14698",
+        "name": "Svoi/Light/Mobile/Composer/Idle",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14707",
+        "name": "Svoi/Light/Mobile/Composer/Recording",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13246",
+        "name": "Svoi/Mobile/Button/End",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13249",
+        "name": "Svoi/Mobile/Call/Heading",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13255",
+        "name": "Svoi/Mobile/Call/Person",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13260",
+        "name": "Svoi/Mobile/Call/Controls",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13265",
+        "name": "Svoi/Mobile/Video/Preview",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14721",
+        "name": "Svoi/Light/Mobile/Button/End",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14724",
+        "name": "Svoi/Light/Mobile/Call/Heading",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14730",
+        "name": "Svoi/Light/Mobile/Call/Person",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14735",
+        "name": "Svoi/Light/Mobile/Call/Controls",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14740",
+        "name": "Svoi/Light/Mobile/Video/Preview",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13277",
+        "name": "Svoi/Mobile/Account/Capacity",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13286",
+        "name": "Svoi/Mobile/Account/Device",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14751",
+        "name": "Svoi/Light/Mobile/Account/Capacity",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14760",
+        "name": "Svoi/Light/Mobile/Account/Device",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13793",
+        "name": "Svoi/Desktop/Navigation/Sidebar",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13844",
+        "name": "Svoi/Desktop/Conversation/Header",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13853",
+        "name": "Svoi/Desktop/Conversation/Day",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13857",
+        "name": "Svoi/Desktop/Message/Incoming",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13862",
+        "name": "Svoi/Desktop/Message/Outgoing",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13866",
+        "name": "Svoi/Desktop/Message/Voice",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13905",
+        "name": "Svoi/Desktop/Conversation/Composer",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13915",
+        "name": "Svoi/Desktop/People/Circle",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13952",
+        "name": "Svoi/Desktop/Conversation/Pin",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13957",
+        "name": "Svoi/Desktop/People/Profile",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13970",
+        "name": "Svoi/Desktop/Call/Header",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13976",
+        "name": "Svoi/Desktop/Call/Speaker",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13986",
+        "name": "Svoi/Desktop/Call/Guest",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13992",
+        "name": "Svoi/Desktop/Call/You",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13998",
+        "name": "Svoi/Desktop/Call/Toolbar",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14010",
+        "name": "Svoi/Desktop/Call/Eligibility",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14013",
+        "name": "Svoi/Desktop/Account/Header",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14017",
+        "name": "Svoi/Desktop/Account/Profile",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14027",
+        "name": "Svoi/Desktop/Account/Devices",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14048",
+        "name": "Svoi/Desktop/Account/Hint",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:15266",
+        "name": "Svoi/Light/Desktop/Navigation/Sidebar",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:15317",
+        "name": "Svoi/Light/Desktop/Conversation/Header",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:15326",
+        "name": "Svoi/Light/Desktop/Conversation/Day",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:15330",
+        "name": "Svoi/Light/Desktop/Message/Incoming",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:15335",
+        "name": "Svoi/Light/Desktop/Message/Outgoing",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:15339",
+        "name": "Svoi/Light/Desktop/Message/Voice",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:15378",
+        "name": "Svoi/Light/Desktop/Conversation/Composer",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:15388",
+        "name": "Svoi/Light/Desktop/People/Circle",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:15425",
+        "name": "Svoi/Light/Desktop/Conversation/Pin",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:15430",
+        "name": "Svoi/Light/Desktop/People/Profile",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:15443",
+        "name": "Svoi/Light/Desktop/Call/Header",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:15449",
+        "name": "Svoi/Light/Desktop/Call/Speaker",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:15459",
+        "name": "Svoi/Light/Desktop/Call/Guest",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:15465",
+        "name": "Svoi/Light/Desktop/Call/You",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:15471",
+        "name": "Svoi/Light/Desktop/Call/Toolbar",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:15483",
+        "name": "Svoi/Light/Desktop/Call/Eligibility",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:15486",
+        "name": "Svoi/Light/Desktop/Account/Header",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:15490",
+        "name": "Svoi/Light/Desktop/Account/Profile",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:15500",
+        "name": "Svoi/Light/Desktop/Account/Devices",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:15521",
+        "name": "Svoi/Light/Desktop/Account/Hint",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:14540",
+        "name": "Svoi/Brand/PaletteLight",
+        "type": "COMPONENT"
+      }
+    ],
+    "variables": [
+      {
+        "name": "neutral/950",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "neutral/900",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "neutral/850",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "neutral/700",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "neutral/100",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "neutral/400",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "accent/500",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "secure/500",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "danger/500",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "warning/500",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "light/background",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "light/surface",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "light/surfaceSecondary",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "light/border",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "light/text",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "light/muted",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "bubble/outDark",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "bubble/inDark",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "bubble/outLight",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "bubble/inLight",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "color/bg/base",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:138"
+      },
+      {
+        "name": "color/surface/base",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:138"
+      },
+      {
+        "name": "color/surface/raised",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:138"
+      },
+      {
+        "name": "color/border/default",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:138"
+      },
+      {
+        "name": "color/text/primary",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:138"
+      },
+      {
+        "name": "color/text/secondary",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:138"
+      },
+      {
+        "name": "color/accent/default",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:138"
+      },
+      {
+        "name": "color/status/secure",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:138"
+      },
+      {
+        "name": "color/status/danger",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:138"
+      },
+      {
+        "name": "color/status/warning",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:138"
+      },
+      {
+        "name": "color/bubble/incoming",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:138"
+      },
+      {
+        "name": "color/bubble/outgoing",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:138"
+      },
+      {
+        "name": "color/bg/base",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:151"
+      },
+      {
+        "name": "color/surface/base",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:151"
+      },
+      {
+        "name": "color/surface/raised",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:151"
+      },
+      {
+        "name": "color/border/default",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:151"
+      },
+      {
+        "name": "color/text/primary",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:151"
+      },
+      {
+        "name": "color/text/secondary",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:151"
+      },
+      {
+        "name": "color/accent/default",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:151"
+      },
+      {
+        "name": "color/status/secure",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:151"
+      },
+      {
+        "name": "color/status/danger",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:151"
+      },
+      {
+        "name": "color/status/warning",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:151"
+      },
+      {
+        "name": "color/bubble/incoming",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:151"
+      },
+      {
+        "name": "color/bubble/outgoing",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:151"
+      },
+      {
+        "name": "spacing/2xs",
+        "type": "FLOAT",
+        "collectionId": "VariableCollectionId:2:164"
+      },
+      {
+        "name": "spacing/xs",
+        "type": "FLOAT",
+        "collectionId": "VariableCollectionId:2:164"
+      },
+      {
+        "name": "spacing/sm",
+        "type": "FLOAT",
+        "collectionId": "VariableCollectionId:2:164"
+      },
+      {
+        "name": "spacing/md",
+        "type": "FLOAT",
+        "collectionId": "VariableCollectionId:2:164"
+      },
+      {
+        "name": "spacing/lg",
+        "type": "FLOAT",
+        "collectionId": "VariableCollectionId:2:164"
+      },
+      {
+        "name": "radius/component",
+        "type": "FLOAT",
+        "collectionId": "VariableCollectionId:2:164"
+      },
+      {
+        "name": "radius/media",
+        "type": "FLOAT",
+        "collectionId": "VariableCollectionId:2:164"
+      },
+      {
+        "name": "radius/full",
+        "type": "FLOAT",
+        "collectionId": "VariableCollectionId:2:164"
+      },
+      {
+        "name": "stroke/divider",
+        "type": "FLOAT",
+        "collectionId": "VariableCollectionId:2:164"
+      },
+      {
+        "name": "size/rail",
+        "type": "FLOAT",
+        "collectionId": "VariableCollectionId:2:164"
+      },
+      {
+        "name": "size/row",
+        "type": "FLOAT",
+        "collectionId": "VariableCollectionId:2:164"
+      },
+      {
+        "name": "size/touch",
+        "type": "FLOAT",
+        "collectionId": "VariableCollectionId:2:164"
+      }
+    ],
+    "collections": [
+      {
+        "id": "VariableCollectionId:2:117",
+        "name": "FedMes / Primitives",
+        "count": 20,
+        "modes": [
+          "Value"
+        ]
+      },
+      {
+        "id": "VariableCollectionId:2:138",
+        "name": "FedMes / Semantic Dark",
+        "count": 12,
+        "modes": [
+          "Dark"
+        ]
+      },
+      {
+        "id": "VariableCollectionId:2:151",
+        "name": "FedMes / Semantic Light",
+        "count": 12,
+        "modes": [
+          "Light"
+        ]
+      },
+      {
+        "id": "VariableCollectionId:2:164",
+        "name": "FedMes / Metrics",
+        "count": 12,
+        "modes": [
+          "Value"
+        ]
+      }
+    ],
+    "textStyles": [
+      "FedMes/Display/22",
+      "FedMes/Title/19",
+      "FedMes/Body/14",
+      "FedMes/Body Strong/14",
+      "FedMes/Action/13",
+      "FedMes/Caption/11"
+    ],
+    "screens": [
+      {
+        "id": "2:13030",
+        "name": "FedMes Remote / Свои / Сценарии и принципы",
+        "width": 1400,
+        "height": 755,
+        "section": null
+      },
+      {
+        "id": "2:13297",
+        "name": "FedMes Remote / Свои / Android / 01 · Чаты",
+        "width": 390,
+        "height": 844,
+        "section": null
+      },
+      {
+        "id": "2:13378",
+        "name": "FedMes Remote / Свои / Android / 02 · Общий канал",
+        "width": 390,
+        "height": 844,
+        "section": null
+      },
+      {
+        "id": "2:13454",
+        "name": "FedMes Remote / Свои / Android / 03 · Личный чат и запись",
+        "width": 390,
+        "height": 844,
+        "section": null
+      },
+      {
+        "id": "2:13525",
+        "name": "FedMes Remote / Свои / Android / 04 · Общий аудиозвонок",
+        "width": 390,
+        "height": 844,
+        "section": null
+      },
+      {
+        "id": "2:13569",
+        "name": "FedMes Remote / Свои / Android / 05 · Личный видеозвонок",
+        "width": 390,
+        "height": 844,
+        "section": null
+      },
+      {
+        "id": "2:13609",
+        "name": "FedMes Remote / Свои / Android / 06 · Участники круга",
+        "width": 390,
+        "height": 844,
+        "section": null
+      },
+      {
+        "id": "2:13686",
+        "name": "FedMes Remote / Свои / Android / 07 · Мои устройства",
+        "width": 390,
+        "height": 844,
+        "section": null
+      },
+      {
+        "id": "2:13743",
+        "name": "FedMes Remote / Свои / Android / 08 · Начало общего звонка",
+        "width": 390,
+        "height": 844,
+        "section": null
+      },
+      {
+        "id": "2:14052",
+        "name": "FedMes Remote / Свои / Windows / 01 · Общий чат",
+        "width": 1440,
+        "height": 900,
+        "section": null
+      },
+      {
+        "id": "2:14217",
+        "name": "FedMes Remote / Свои / Windows / 02 · Личная переписка",
+        "width": 1440,
+        "height": 900,
+        "section": null
+      },
+      {
+        "id": "2:14353",
+        "name": "FedMes Remote / Свои / Windows / 03 · Групповой звонок",
+        "width": 1440,
+        "height": 900,
+        "section": null
+      },
+      {
+        "id": "2:14448",
+        "name": "FedMes Remote / Свои / Windows / 04 · Профиль и устройства",
+        "width": 1440,
+        "height": 900,
+        "section": null
+      },
+      {
+        "id": "2:14771",
+        "name": "FedMes Remote / Свои / Android / Light / 01 · Чаты",
+        "width": 390,
+        "height": 844,
+        "section": null
+      },
+      {
+        "id": "2:14852",
+        "name": "FedMes Remote / Свои / Android / Light / 02 · Общий канал",
+        "width": 390,
+        "height": 844,
+        "section": null
+      },
+      {
+        "id": "2:14928",
+        "name": "FedMes Remote / Свои / Android / Light / 03 · Личный чат и запись",
+        "width": 390,
+        "height": 844,
+        "section": null
+      },
+      {
+        "id": "2:14999",
+        "name": "FedMes Remote / Свои / Android / Light / 04 · Общий аудиозвонок",
+        "width": 390,
+        "height": 844,
+        "section": null
+      },
+      {
+        "id": "2:15043",
+        "name": "FedMes Remote / Свои / Android / Light / 05 · Личный видеозвонок",
+        "width": 390,
+        "height": 844,
+        "section": null
+      },
+      {
+        "id": "2:15083",
+        "name": "FedMes Remote / Свои / Android / Light / 06 · Участники круга",
+        "width": 390,
+        "height": 844,
+        "section": null
+      },
+      {
+        "id": "2:15160",
+        "name": "FedMes Remote / Свои / Android / Light / 07 · Мои устройства",
+        "width": 390,
+        "height": 844,
+        "section": null
+      },
+      {
+        "id": "2:15217",
+        "name": "FedMes Remote / Свои / Android / Light / 08 · Начало общего звонка",
+        "width": 390,
+        "height": 844,
+        "section": null
+      },
+      {
+        "id": "2:15525",
+        "name": "FedMes Remote / Свои / Windows / Light / 01 · Общий чат",
+        "width": 1440,
+        "height": 900,
+        "section": null
+      },
+      {
+        "id": "2:15690",
+        "name": "FedMes Remote / Свои / Windows / Light / 02 · Личная переписка",
+        "width": 1440,
+        "height": 900,
+        "section": null
+      },
+      {
+        "id": "2:15826",
+        "name": "FedMes Remote / Свои / Windows / Light / 03 · Групповой звонок",
+        "width": 1440,
+        "height": 900,
+        "section": null
+      },
+      {
+        "id": "2:15921",
+        "name": "FedMes Remote / Свои / Windows / Light / 04 · Профиль и устройства",
+        "width": 1440,
+        "height": 900,
+        "section": null
+      }
+    ]
+  }
+}
