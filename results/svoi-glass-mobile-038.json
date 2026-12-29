@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-mobile-038",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 866,
+  "completedAt": "2026-12-29T09:51:23.386Z",
+  "output": {
+    "id": "3:2037",
+    "name": "Svoi/Mobile/Settings/About",
+    "existed": false
+  }
+}
