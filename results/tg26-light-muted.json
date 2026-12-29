@@ -3,13 +3,13 @@
   "jobId": "tg26-light-muted",
   "status": "completed",
   "command": "upsert_color_token",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 202,
-  "completedAt": "2026-09-19T12:20:26.426Z",
+  "completedAt": "2026-12-29T09:18:03.941Z",
   "output": {
-    "id": "VariableID:18:43",
+    "id": "VariableID:2:157",
     "name": "color/text/secondary"
   }
 }
