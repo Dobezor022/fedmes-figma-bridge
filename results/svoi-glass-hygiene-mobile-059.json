@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-hygiene-mobile-059",
+  "status": "completed",
+  "command": "compose_screen",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 1056,
+  "completedAt": "2026-12-29T10:02:56.949Z",
+  "output": {
+    "id": "3:7343",
+    "name": "FedMes Remote / Свои / Android / Light / 05 · Личный видеозвонок",
+    "instances": 7
+  }
+}
