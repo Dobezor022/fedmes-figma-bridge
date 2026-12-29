@@ -3,13 +3,13 @@
   "jobId": "atlas-desktop-auth",
   "status": "completed",
   "command": "compose_screen",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 163,
-  "completedAt": "2026-09-19T12:13:30.696Z",
+  "completedAt": "2026-12-29T09:16:29.765Z",
   "output": {
-    "id": "24:6531",
+    "id": "2:6706",
     "name": "FedMes Remote / Component Atlas / Desktop Auth and Feedback",
     "instances": 20
   }
