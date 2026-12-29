@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-20261229-mobile-03",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 697,
+  "completedAt": "2026-12-29T09:35:18.484Z",
+  "output": {
+    "id": "2:13099",
+    "name": "Svoi/Mobile/Header/Brand",
+    "existed": false
+  }
+}
