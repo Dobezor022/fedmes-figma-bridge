@@ -3,13 +3,13 @@
   "jobId": "phase2-group-member",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 57,
-  "completedAt": "2026-09-19T12:03:20.780Z",
+  "completedAt": "2026-12-29T09:12:02.636Z",
   "output": {
-    "id": "24:2854",
+    "id": "2:3030",
     "name": "Group/MemberRow",
     "existed": false,
     "variants": 4
