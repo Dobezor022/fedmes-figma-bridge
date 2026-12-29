@@ -3,13 +3,13 @@
   "jobId": "strict-desktop-conversation-header",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 338,
-  "completedAt": "2026-09-19T12:45:18.581Z",
+  "completedAt": "2026-12-29T09:23:36.570Z",
   "output": {
-    "id": "24:3138",
+    "id": "2:3313",
     "name": "Desktop/ConversationHeader",
     "existed": true,
     "variants": 2
