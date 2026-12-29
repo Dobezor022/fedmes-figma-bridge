@@ -3,13 +3,13 @@
   "jobId": "phase3-settings-slider-row",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 70,
-  "completedAt": "2026-09-19T12:05:45.893Z",
+  "completedAt": "2026-12-29T09:12:36.733Z",
   "output": {
-    "id": "24:3187",
+    "id": "2:3362",
     "name": "Settings/SliderRow",
     "existed": false,
     "variants": 2
