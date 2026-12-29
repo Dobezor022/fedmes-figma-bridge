@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-desktop-028",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 952,
+  "completedAt": "2026-12-29T09:56:48.955Z",
+  "output": {
+    "id": "3:3998",
+    "name": "Svoi/Desktop/Customization/Notifications",
+    "existed": false
+  }
+}
