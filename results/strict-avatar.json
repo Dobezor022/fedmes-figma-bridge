@@ -3,13 +3,13 @@
   "jobId": "strict-avatar",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 308,
-  "completedAt": "2026-09-19T12:42:24.407Z",
+  "completedAt": "2026-12-29T09:22:35.237Z",
   "output": {
-    "id": "24:128",
+    "id": "2:306",
     "name": "Avatar",
     "existed": true,
     "variants": 6
