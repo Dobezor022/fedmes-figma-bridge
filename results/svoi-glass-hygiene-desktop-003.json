@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-hygiene-desktop-003",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 1064,
+  "completedAt": "2026-12-29T10:03:53.334Z",
+  "output": {
+    "id": "3:7775",
+    "name": "Svoi/Desktop/Conversation/Day",
+    "existed": false
+  }
+}
