@@ -3,13 +3,13 @@
   "jobId": "fm26-compose-fab",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 255,
-  "completedAt": "2026-09-19T12:29:55.447Z",
+  "completedAt": "2026-12-29T09:20:24.978Z",
   "output": {
-    "id": "24:8503",
+    "id": "2:8670",
     "name": "FedMes26/Chat/ComposeFAB",
     "existed": false,
     "variants": 2
