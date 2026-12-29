@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-desktop-038",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 962,
+  "completedAt": "2026-12-29T09:57:49.132Z",
+  "output": {
+    "id": "3:4174",
+    "name": "Svoi/Light/Desktop/Conversation/Composer",
+    "existed": false
+  }
+}
