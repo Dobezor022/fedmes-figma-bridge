@@ -1,16 +1,12 @@
 {
   "version": 1,
   "jobId": "pro26-screen-search-error",
-  "status": "completed",
+  "status": "failed",
   "command": "compose_screen",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 426,
-  "completedAt": "2026-09-19T12:59:00.840Z",
-  "output": {
-    "id": "26:7646",
-    "name": "FedMes Remote / FedMes 2026 / Android / Search Error",
-    "instances": 6
-  }
+  "completedAt": "2026-12-29T09:28:15.212Z",
+  "error": "    at bridgeComposeScreen (PLUGIN_0_SOURCE:1083:29)\n"
 }
