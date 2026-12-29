@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-desktop-056",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 980,
+  "completedAt": "2026-12-29T09:58:39.217Z",
+  "output": {
+    "id": "3:4377",
+    "name": "Svoi/Light/Desktop/Customization/Wallpaper",
+    "existed": false
+  }
+}
