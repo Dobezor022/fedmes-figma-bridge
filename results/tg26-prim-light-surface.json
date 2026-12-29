@@ -3,13 +3,13 @@
   "jobId": "tg26-prim-light-surface",
   "status": "completed",
   "command": "upsert_color_token",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 211,
-  "completedAt": "2026-09-19T12:20:42.114Z",
+  "completedAt": "2026-12-29T09:18:22.128Z",
   "output": {
-    "id": "VariableID:18:15",
+    "id": "VariableID:2:129",
     "name": "light/surface"
   }
 }
