@@ -3,13 +3,13 @@
   "jobId": "strict-message-roundvideo",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 330,
-  "completedAt": "2026-09-19T12:45:05.238Z",
+  "completedAt": "2026-12-29T09:23:19.643Z",
   "output": {
-    "id": "24:1275",
+    "id": "2:1449",
     "name": "Message/RoundVideo",
     "existed": true,
     "variants": 8
