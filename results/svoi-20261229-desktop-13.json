@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-20261229-desktop-13",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 744,
+  "completedAt": "2026-12-29T09:36:50.320Z",
+  "output": {
+    "id": "2:13986",
+    "name": "Svoi/Desktop/Call/Guest",
+    "existed": false
+  }
+}
