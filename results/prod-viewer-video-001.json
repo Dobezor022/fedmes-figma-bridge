@@ -3,13 +3,13 @@
   "jobId": "prod-viewer-video-001",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 27,
-  "completedAt": "2026-09-19T11:58:12.260Z",
+  "completedAt": "2026-12-29T09:10:41.300Z",
   "output": {
-    "id": "24:2329",
+    "id": "2:2505",
     "name": "Viewer/Video",
     "existed": false,
     "variants": 2
