@@ -3,13 +3,13 @@
   "jobId": "strict-viewer-file",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 320,
-  "completedAt": "2026-09-19T12:44:04.520Z",
+  "completedAt": "2026-12-29T09:23:00.017Z",
   "output": {
-    "id": "24:2343",
+    "id": "2:2519",
     "name": "Viewer/File",
     "existed": true,
     "variants": 2
