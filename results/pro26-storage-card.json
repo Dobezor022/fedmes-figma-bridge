@@ -3,13 +3,13 @@
   "jobId": "pro26-storage-card",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 390,
-  "completedAt": "2026-09-19T12:54:03.993Z",
+  "completedAt": "2026-12-29T09:26:05.616Z",
   "output": {
-    "id": "26:5941",
+    "id": "2:11303",
     "name": "FedMes26/Settings/StorageCard",
     "existed": false,
     "variants": 2
