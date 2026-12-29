@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-desktop-029",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 953,
+  "completedAt": "2026-12-29T09:56:50.890Z",
+  "output": {
+    "id": "3:4020",
+    "name": "Svoi/Desktop/Customization/Privacy",
+    "existed": false
+  }
+}
