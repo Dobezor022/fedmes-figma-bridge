@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-desktop-072",
+  "status": "completed",
+  "command": "compose_screen",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 996,
+  "completedAt": "2026-12-29T09:59:11.748Z",
+  "output": {
+    "id": "3:5900",
+    "name": "FedMes Remote / Свои / Windows / Light / 06 · Уведомления и приватность",
+    "instances": 7
+  }
+}
