@@ -1,0 +1,1678 @@
+{
+  "version": 1,
+  "bridgeVersion": 10,
+  "jobId": "svoi-v10-audit-final-20261229",
+  "status": "completed",
+  "command": "audit_svoi",
+  "targetFileKey": "7Dzad2EPajB2O5sSPKhBnw",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "relay": "google-sheet",
+  "sheetSeq": 1088,
+  "completedAt": "2026-12-29T10:28:31.232Z",
+  "output": {
+    "inventory": {
+      "bridgeVersion": 10,
+      "targetFileKey": "7Dzad2EPajB2O5sSPKhBnw",
+      "identity": "exact page/component/screen inventory (fileKey not available)",
+      "pages": [
+        {
+          "id": "2:12973",
+          "name": "01 Product Screens"
+        },
+        {
+          "id": "2:12972",
+          "name": "02 Design System"
+        },
+        {
+          "id": "0:1",
+          "name": "03 Сценарии"
+        }
+      ],
+      "masters": [
+        {
+          "id": "2:16012",
+          "name": "Svoi/Brand/Identity",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 88,
+          "width": 620,
+          "height": 220
+        },
+        {
+          "id": "2:16020",
+          "name": "Svoi/Brand/Palette",
+          "type": "COMPONENT",
+          "x": 804,
+          "y": 88,
+          "width": 700,
+          "height": 275
+        },
+        {
+          "id": "2:16072",
+          "name": "Svoi/Brand/Type",
+          "type": "COMPONENT",
+          "x": 1616,
+          "y": 88,
+          "width": 620,
+          "height": 225
+        },
+        {
+          "id": "2:16078",
+          "name": "Svoi/Rules/Identity",
+          "type": "COMPONENT",
+          "x": 2268,
+          "y": 88,
+          "width": 620,
+          "height": 195
+        },
+        {
+          "id": "2:16083",
+          "name": "Svoi/Rules/Chat",
+          "type": "COMPONENT",
+          "x": 1536,
+          "y": 88,
+          "width": 620,
+          "height": 195
+        },
+        {
+          "id": "2:16088",
+          "name": "Svoi/Rules/Call",
+          "type": "COMPONENT",
+          "x": 804,
+          "y": 88,
+          "width": 620,
+          "height": 195
+        },
+        {
+          "id": "2:16093",
+          "name": "Svoi/Rules/Appearance",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 88,
+          "width": 620,
+          "height": 195
+        },
+        {
+          "id": "2:16195",
+          "name": "Svoi/Mobile/System/Gesture",
+          "type": "COMPONENT",
+          "x": 996,
+          "y": 280,
+          "width": 390,
+          "height": 22
+        },
+        {
+          "id": "3:150",
+          "name": "Svoi/Mobile/Button/Primary",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 280,
+          "width": 350,
+          "height": 53
+        },
+        {
+          "id": "3:153",
+          "name": "Svoi/Mobile/Button/Secondary",
+          "type": "COMPONENT",
+          "x": 534,
+          "y": 280,
+          "width": 350,
+          "height": 49
+        },
+        {
+          "id": "3:207",
+          "name": "Svoi/Mobile/Type/Intro",
+          "type": "COMPONENT",
+          "x": 2000,
+          "y": 280,
+          "width": 350,
+          "height": 80
+        },
+        {
+          "id": "3:2052",
+          "name": "Svoi/Light/Mobile/System/Gesture",
+          "type": "COMPONENT",
+          "x": 996,
+          "y": 88,
+          "width": 390,
+          "height": 22
+        },
+        {
+          "id": "3:2195",
+          "name": "Svoi/Light/Mobile/Button/Primary",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 88,
+          "width": 350,
+          "height": 53
+        },
+        {
+          "id": "3:2198",
+          "name": "Svoi/Light/Mobile/Button/Secondary",
+          "type": "COMPONENT",
+          "x": 534,
+          "y": 88,
+          "width": 350,
+          "height": 49
+        },
+        {
+          "id": "3:2252",
+          "name": "Svoi/Light/Mobile/Type/Intro",
+          "type": "COMPONENT",
+          "x": 2000,
+          "y": 88,
+          "width": 350,
+          "height": 80
+        },
+        {
+          "id": "3:6025",
+          "name": "Svoi/Mobile/System/Status",
+          "type": "COMPONENT",
+          "x": 1498,
+          "y": 280,
+          "width": 390,
+          "height": 34
+        },
+        {
+          "id": "3:6045",
+          "name": "Svoi/Mobile/Type/Section",
+          "type": "COMPONENT",
+          "x": 2924,
+          "y": 280,
+          "width": 350,
+          "height": 26
+        },
+        {
+          "id": "3:6059",
+          "name": "Svoi/Mobile/Type/Note",
+          "type": "COMPONENT",
+          "x": 2462,
+          "y": 280,
+          "width": 350,
+          "height": 44
+        },
+        {
+          "id": "3:6219",
+          "name": "Svoi/Light/Mobile/System/Status",
+          "type": "COMPONENT",
+          "x": 1498,
+          "y": 88,
+          "width": 390,
+          "height": 34
+        },
+        {
+          "id": "3:6239",
+          "name": "Svoi/Light/Mobile/Type/Section",
+          "type": "COMPONENT",
+          "x": 2924,
+          "y": 88,
+          "width": 350,
+          "height": 26
+        },
+        {
+          "id": "3:6253",
+          "name": "Svoi/Light/Mobile/Type/Note",
+          "type": "COMPONENT",
+          "x": 2462,
+          "y": 88,
+          "width": 350,
+          "height": 44
+        },
+        {
+          "id": "2:16254",
+          "name": "Svoi/Mobile/Nav/Chats",
+          "type": "COMPONENT",
+          "x": 534,
+          "y": 270,
+          "width": 350,
+          "height": 56
+        },
+        {
+          "id": "2:16261",
+          "name": "Svoi/Mobile/Nav/Calls",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 270,
+          "width": 350,
+          "height": 56
+        },
+        {
+          "id": "3:2",
+          "name": "Svoi/Mobile/Nav/People",
+          "type": "COMPONENT",
+          "x": 996,
+          "y": 270,
+          "width": 350,
+          "height": 56
+        },
+        {
+          "id": "3:2111",
+          "name": "Svoi/Light/Mobile/Nav/Chats",
+          "type": "COMPONENT",
+          "x": 1458,
+          "y": 88,
+          "width": 350,
+          "height": 56
+        },
+        {
+          "id": "3:2118",
+          "name": "Svoi/Light/Mobile/Nav/Calls",
+          "type": "COMPONENT",
+          "x": 996,
+          "y": 88,
+          "width": 350,
+          "height": 56
+        },
+        {
+          "id": "3:2125",
+          "name": "Svoi/Light/Mobile/Nav/People",
+          "type": "COMPONENT",
+          "x": 1920,
+          "y": 88,
+          "width": 350,
+          "height": 56
+        },
+        {
+          "id": "3:6035",
+          "name": "Svoi/Mobile/Header/Brand",
+          "type": "COMPONENT",
+          "x": 2382,
+          "y": 88,
+          "width": 350,
+          "height": 68
+        },
+        {
+          "id": "3:6048",
+          "name": "Svoi/Mobile/Header/Detail",
+          "type": "COMPONENT",
+          "x": 2844,
+          "y": 88,
+          "width": 350,
+          "height": 70
+        },
+        {
+          "id": "3:6229",
+          "name": "Svoi/Light/Mobile/Header/Brand",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 88,
+          "width": 350,
+          "height": 68
+        },
+        {
+          "id": "3:6242",
+          "name": "Svoi/Light/Mobile/Header/Detail",
+          "type": "COMPONENT",
+          "x": 534,
+          "y": 88,
+          "width": 350,
+          "height": 70
+        },
+        {
+          "id": "3:6055",
+          "name": "Svoi/Mobile/Type/Date",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 284,
+          "width": 350,
+          "height": 23
+        },
+        {
+          "id": "3:6092",
+          "name": "Svoi/Mobile/Event/Call",
+          "type": "COMPONENT",
+          "x": 2110,
+          "y": 88,
+          "width": 350,
+          "height": 74
+        },
+        {
+          "id": "3:6100",
+          "name": "Svoi/Mobile/Message/Incoming",
+          "type": "COMPONENT",
+          "x": 2572,
+          "y": 88,
+          "width": 274,
+          "height": 84
+        },
+        {
+          "id": "3:6104",
+          "name": "Svoi/Mobile/Message/Outgoing",
+          "type": "COMPONENT",
+          "x": 2958,
+          "y": 88,
+          "width": 246,
+          "height": 66
+        },
+        {
+          "id": "3:6107",
+          "name": "Svoi/Mobile/Message/Voice",
+          "type": "COMPONENT",
+          "x": 3316,
+          "y": 88,
+          "width": 258,
+          "height": 84
+        },
+        {
+          "id": "3:6249",
+          "name": "Svoi/Light/Mobile/Type/Date",
+          "type": "COMPONENT",
+          "x": 1648,
+          "y": 88,
+          "width": 350,
+          "height": 23
+        },
+        {
+          "id": "3:6286",
+          "name": "Svoi/Light/Mobile/Event/Call",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 88,
+          "width": 350,
+          "height": 74
+        },
+        {
+          "id": "3:6294",
+          "name": "Svoi/Light/Mobile/Message/Incoming",
+          "type": "COMPONENT",
+          "x": 534,
+          "y": 88,
+          "width": 274,
+          "height": 84
+        },
+        {
+          "id": "3:6298",
+          "name": "Svoi/Light/Mobile/Message/Outgoing",
+          "type": "COMPONENT",
+          "x": 920,
+          "y": 88,
+          "width": 246,
+          "height": 66
+        },
+        {
+          "id": "3:6301",
+          "name": "Svoi/Light/Mobile/Message/Voice",
+          "type": "COMPONENT",
+          "x": 1278,
+          "y": 88,
+          "width": 258,
+          "height": 84
+        },
+        {
+          "id": "3:6061",
+          "name": "Svoi/Mobile/Hero/Circle",
+          "type": "COMPONENT",
+          "x": 1458,
+          "y": 88,
+          "width": 350,
+          "height": 142
+        },
+        {
+          "id": "3:6074",
+          "name": "Svoi/Mobile/Row/Online",
+          "type": "COMPONENT",
+          "x": 2382,
+          "y": 88,
+          "width": 350,
+          "height": 68
+        },
+        {
+          "id": "3:6083",
+          "name": "Svoi/Mobile/Row/Offline",
+          "type": "COMPONENT",
+          "x": 1920,
+          "y": 88,
+          "width": 350,
+          "height": 68
+        },
+        {
+          "id": "3:6255",
+          "name": "Svoi/Light/Mobile/Hero/Circle",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 88,
+          "width": 350,
+          "height": 142
+        },
+        {
+          "id": "3:6268",
+          "name": "Svoi/Light/Mobile/Row/Online",
+          "type": "COMPONENT",
+          "x": 996,
+          "y": 88,
+          "width": 350,
+          "height": 68
+        },
+        {
+          "id": "3:6277",
+          "name": "Svoi/Light/Mobile/Row/Offline",
+          "type": "COMPONENT",
+          "x": 534,
+          "y": 88,
+          "width": 350,
+          "height": 68
+        },
+        {
+          "id": "3:131",
+          "name": "Svoi/Mobile/Composer/Idle",
+          "type": "COMPONENT",
+          "x": 996,
+          "y": 88,
+          "width": 350,
+          "height": 54
+        },
+        {
+          "id": "3:2176",
+          "name": "Svoi/Light/Mobile/Composer/Idle",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 88,
+          "width": 350,
+          "height": 54
+        },
+        {
+          "id": "3:6136",
+          "name": "Svoi/Mobile/Composer/Recording",
+          "type": "COMPONENT",
+          "x": 1458,
+          "y": 88,
+          "width": 350,
+          "height": 64
+        },
+        {
+          "id": "3:6330",
+          "name": "Svoi/Light/Mobile/Composer/Recording",
+          "type": "COMPONENT",
+          "x": 534,
+          "y": 88,
+          "width": 350,
+          "height": 64
+        },
+        {
+          "id": "3:157",
+          "name": "Svoi/Mobile/Button/End",
+          "type": "COMPONENT",
+          "x": 2197,
+          "y": 88,
+          "width": 350,
+          "height": 51
+        },
+        {
+          "id": "3:172",
+          "name": "Svoi/Mobile/Call/Controls",
+          "type": "COMPONENT",
+          "x": 2659,
+          "y": 88,
+          "width": 350,
+          "height": 58
+        },
+        {
+          "id": "3:2202",
+          "name": "Svoi/Light/Mobile/Button/End",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 88,
+          "width": 350,
+          "height": 51
+        },
+        {
+          "id": "3:2217",
+          "name": "Svoi/Light/Mobile/Call/Controls",
+          "type": "COMPONENT",
+          "x": 534,
+          "y": 88,
+          "width": 350,
+          "height": 58
+        },
+        {
+          "id": "3:6145",
+          "name": "Svoi/Mobile/Call/Heading",
+          "type": "COMPONENT",
+          "x": 3121,
+          "y": 88,
+          "width": 350,
+          "height": 96
+        },
+        {
+          "id": "3:6151",
+          "name": "Svoi/Mobile/Call/Person",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 506,
+          "width": 165,
+          "height": 148
+        },
+        {
+          "id": "3:6157",
+          "name": "Svoi/Mobile/Video/Preview",
+          "type": "COMPONENT",
+          "x": 349,
+          "y": 506,
+          "width": 350,
+          "height": 306
+        },
+        {
+          "id": "3:6339",
+          "name": "Svoi/Light/Mobile/Call/Heading",
+          "type": "COMPONENT",
+          "x": 996,
+          "y": 88,
+          "width": 350,
+          "height": 96
+        },
+        {
+          "id": "3:6345",
+          "name": "Svoi/Light/Mobile/Call/Person",
+          "type": "COMPONENT",
+          "x": 1458,
+          "y": 88,
+          "width": 165,
+          "height": 148
+        },
+        {
+          "id": "3:6351",
+          "name": "Svoi/Light/Mobile/Video/Preview",
+          "type": "COMPONENT",
+          "x": 1735,
+          "y": 88,
+          "width": 350,
+          "height": 306
+        },
+        {
+          "id": "3:210",
+          "name": "Svoi/Mobile/Appearance/Entry",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 658,
+          "width": 350,
+          "height": 53
+        },
+        {
+          "id": "3:216",
+          "name": "Svoi/Mobile/Appearance/ThemeSelector",
+          "type": "COMPONENT",
+          "x": 996,
+          "y": 658,
+          "width": 350,
+          "height": 146
+        },
+        {
+          "id": "3:238",
+          "name": "Svoi/Mobile/Appearance/Accent",
+          "type": "COMPONENT",
+          "x": 2844,
+          "y": 351,
+          "width": 350,
+          "height": 94
+        },
+        {
+          "id": "3:247",
+          "name": "Svoi/Mobile/Appearance/Wallpaper",
+          "type": "COMPONENT",
+          "x": 1458,
+          "y": 658,
+          "width": 350,
+          "height": 132
+        },
+        {
+          "id": "3:278",
+          "name": "Svoi/Mobile/Settings/Notifications",
+          "type": "COMPONENT",
+          "x": 2844,
+          "y": 658,
+          "width": 350,
+          "height": 137
+        },
+        {
+          "id": "3:2037",
+          "name": "Svoi/Mobile/Settings/About",
+          "type": "COMPONENT",
+          "x": 1920,
+          "y": 658,
+          "width": 350,
+          "height": 85
+        },
+        {
+          "id": "3:2255",
+          "name": "Svoi/Light/Mobile/Appearance/Entry",
+          "type": "COMPONENT",
+          "x": 1458,
+          "y": 88,
+          "width": 350,
+          "height": 53
+        },
+        {
+          "id": "3:2261",
+          "name": "Svoi/Light/Mobile/Appearance/ThemeSelector",
+          "type": "COMPONENT",
+          "x": 2382,
+          "y": 88,
+          "width": 350,
+          "height": 146
+        },
+        {
+          "id": "3:2283",
+          "name": "Svoi/Light/Mobile/Appearance/Accent",
+          "type": "COMPONENT",
+          "x": 996,
+          "y": 88,
+          "width": 350,
+          "height": 94
+        },
+        {
+          "id": "3:2292",
+          "name": "Svoi/Light/Mobile/Appearance/Wallpaper",
+          "type": "COMPONENT",
+          "x": 2844,
+          "y": 88,
+          "width": 350,
+          "height": 132
+        },
+        {
+          "id": "3:2323",
+          "name": "Svoi/Light/Mobile/Settings/Notifications",
+          "type": "COMPONENT",
+          "x": 996,
+          "y": 351,
+          "width": 350,
+          "height": 137
+        },
+        {
+          "id": "3:2344",
+          "name": "Svoi/Light/Mobile/Settings/About",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 351,
+          "width": 350,
+          "height": 85
+        },
+        {
+          "id": "3:6169",
+          "name": "Svoi/Mobile/Account/Capacity",
+          "type": "COMPONENT",
+          "x": 1920,
+          "y": 351,
+          "width": 350,
+          "height": 114
+        },
+        {
+          "id": "3:6179",
+          "name": "Svoi/Mobile/Account/Device",
+          "type": "COMPONENT",
+          "x": 2382,
+          "y": 351,
+          "width": 350,
+          "height": 66
+        },
+        {
+          "id": "3:6187",
+          "name": "Svoi/Mobile/Appearance/Sliders",
+          "type": "COMPONENT",
+          "x": 534,
+          "y": 658,
+          "width": 350,
+          "height": 151
+        },
+        {
+          "id": "3:6201",
+          "name": "Svoi/Mobile/Settings/MyProfile",
+          "type": "COMPONENT",
+          "x": 2382,
+          "y": 658,
+          "width": 350,
+          "height": 104
+        },
+        {
+          "id": "3:6208",
+          "name": "Svoi/Mobile/Settings/Privacy",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 921,
+          "width": 350,
+          "height": 195
+        },
+        {
+          "id": "3:6363",
+          "name": "Svoi/Light/Mobile/Account/Capacity",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 88,
+          "width": 350,
+          "height": 114
+        },
+        {
+          "id": "3:6373",
+          "name": "Svoi/Light/Mobile/Account/Device",
+          "type": "COMPONENT",
+          "x": 534,
+          "y": 88,
+          "width": 350,
+          "height": 66
+        },
+        {
+          "id": "3:6381",
+          "name": "Svoi/Light/Mobile/Appearance/Sliders",
+          "type": "COMPONENT",
+          "x": 1920,
+          "y": 88,
+          "width": 350,
+          "height": 151
+        },
+        {
+          "id": "3:6395",
+          "name": "Svoi/Light/Mobile/Settings/MyProfile",
+          "type": "COMPONENT",
+          "x": 534,
+          "y": 351,
+          "width": 350,
+          "height": 104
+        },
+        {
+          "id": "3:6402",
+          "name": "Svoi/Light/Mobile/Settings/Privacy",
+          "type": "COMPONENT",
+          "x": 1458,
+          "y": 351,
+          "width": 350,
+          "height": 195
+        },
+        {
+          "id": "3:3649",
+          "name": "Svoi/Desktop/Glass/Canvas",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 2771,
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "id": "3:3769",
+          "name": "Svoi/Desktop/Conversation/Composer",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 1345,
+          "width": 752,
+          "height": 75
+        },
+        {
+          "id": "3:3883",
+          "name": "Svoi/Desktop/Account/Header",
+          "type": "COMPONENT",
+          "x": 1224,
+          "y": 88,
+          "width": 1128,
+          "height": 124
+        },
+        {
+          "id": "3:3920",
+          "name": "Svoi/Desktop/Account/Hint",
+          "type": "COMPONENT",
+          "x": 2464,
+          "y": 88,
+          "width": 1040,
+          "height": 86
+        },
+        {
+          "id": "3:3924",
+          "name": "Svoi/Desktop/Customization/Header",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 1928,
+          "width": 1128,
+          "height": 122
+        },
+        {
+          "id": "3:3928",
+          "name": "Svoi/Desktop/Customization/Tabs",
+          "type": "COMPONENT",
+          "x": 2556,
+          "y": 1928,
+          "width": 1040,
+          "height": 54
+        },
+        {
+          "id": "3:3934",
+          "name": "Svoi/Desktop/Customization/Theme",
+          "type": "COMPONENT",
+          "x": 1224,
+          "y": 2412,
+          "width": 1040,
+          "height": 213
+        },
+        {
+          "id": "3:3957",
+          "name": "Svoi/Desktop/Customization/AccentAndGlass",
+          "type": "COMPONENT",
+          "x": 936,
+          "y": 1569,
+          "width": 505,
+          "height": 247
+        },
+        {
+          "id": "3:3972",
+          "name": "Svoi/Desktop/Customization/Wallpaper",
+          "type": "COMPONENT",
+          "x": 2376,
+          "y": 2412,
+          "width": 515,
+          "height": 247
+        },
+        {
+          "id": "3:3989",
+          "name": "Svoi/Desktop/Customization/TextSize",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 2412,
+          "width": 1040,
+          "height": 110
+        },
+        {
+          "id": "3:3998",
+          "name": "Svoi/Desktop/Customization/Notifications",
+          "type": "COMPONENT",
+          "x": 1312,
+          "y": 1928,
+          "width": 515,
+          "height": 372
+        },
+        {
+          "id": "3:4020",
+          "name": "Svoi/Desktop/Customization/Privacy",
+          "type": "COMPONENT",
+          "x": 1939,
+          "y": 1928,
+          "width": 505,
+          "height": 372
+        },
+        {
+          "id": "3:4042",
+          "name": "Svoi/Desktop/Customization/AccountControls",
+          "type": "COMPONENT",
+          "x": 1553,
+          "y": 1569,
+          "width": 1040,
+          "height": 202
+        },
+        {
+          "id": "3:4054",
+          "name": "Svoi/Light/Desktop/Glass/Canvas",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 6707,
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "id": "3:4060",
+          "name": "Svoi/Light/Desktop/Navigation/Sidebar",
+          "type": "COMPONENT",
+          "x": 3180,
+          "y": 6707,
+          "width": 312,
+          "height": 900
+        },
+        {
+          "id": "3:4112",
+          "name": "Svoi/Light/Desktop/Conversation/Header",
+          "type": "COMPONENT",
+          "x": 2254,
+          "y": 5213,
+          "width": 1128,
+          "height": 112
+        },
+        {
+          "id": "3:4122",
+          "name": "Svoi/Light/Desktop/Conversation/Day",
+          "type": "COMPONENT",
+          "x": 1382,
+          "y": 5213,
+          "width": 760,
+          "height": 27
+        },
+        {
+          "id": "3:4126",
+          "name": "Svoi/Light/Desktop/Message/Incoming",
+          "type": "COMPONENT",
+          "x": 1624,
+          "y": 6707,
+          "width": 457,
+          "height": 106
+        },
+        {
+          "id": "3:4131",
+          "name": "Svoi/Light/Desktop/Message/Outgoing",
+          "type": "COMPONENT",
+          "x": 2193,
+          "y": 6707,
+          "width": 403,
+          "height": 86
+        },
+        {
+          "id": "3:4135",
+          "name": "Svoi/Light/Desktop/Message/Voice",
+          "type": "COMPONENT",
+          "x": 2708,
+          "y": 6707,
+          "width": 360,
+          "height": 119
+        },
+        {
+          "id": "3:4174",
+          "name": "Svoi/Light/Desktop/Conversation/Composer",
+          "type": "COMPONENT",
+          "x": 518,
+          "y": 5213,
+          "width": 752,
+          "height": 75
+        },
+        {
+          "id": "3:4184",
+          "name": "Svoi/Light/Desktop/People/Circle",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 7719,
+          "width": 276,
+          "height": 581
+        },
+        {
+          "id": "3:4222",
+          "name": "Svoi/Light/Desktop/Conversation/Pin",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 5505,
+          "width": 752,
+          "height": 68
+        },
+        {
+          "id": "3:4227",
+          "name": "Svoi/Light/Desktop/People/Profile",
+          "type": "COMPONENT",
+          "x": 460,
+          "y": 7719,
+          "width": 276,
+          "height": 435
+        },
+        {
+          "id": "3:4241",
+          "name": "Svoi/Light/Desktop/Call/Header",
+          "type": "COMPONENT",
+          "x": 518,
+          "y": 4725,
+          "width": 1128,
+          "height": 112
+        },
+        {
+          "id": "3:4248",
+          "name": "Svoi/Light/Desktop/Call/Speaker",
+          "type": "COMPONENT",
+          "x": 1758,
+          "y": 4725,
+          "width": 690,
+          "height": 376
+        },
+        {
+          "id": "3:4259",
+          "name": "Svoi/Light/Desktop/Call/Guest",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 4725,
+          "width": 334,
+          "height": 180
+        },
+        {
+          "id": "3:4266",
+          "name": "Svoi/Light/Desktop/Call/You",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 5213,
+          "width": 334,
+          "height": 180
+        },
+        {
+          "id": "3:4273",
+          "name": "Svoi/Light/Desktop/Call/Toolbar",
+          "type": "COMPONENT",
+          "x": 2560,
+          "y": 4725,
+          "width": 1040,
+          "height": 88
+        },
+        {
+          "id": "3:4285",
+          "name": "Svoi/Light/Desktop/Call/Eligibility",
+          "type": "COMPONENT",
+          "x": 2376,
+          "y": 4476,
+          "width": 1040,
+          "height": 100
+        },
+        {
+          "id": "3:4288",
+          "name": "Svoi/Light/Desktop/Account/Header",
+          "type": "COMPONENT",
+          "x": 2000,
+          "y": 3783,
+          "width": 1128,
+          "height": 124
+        },
+        {
+          "id": "3:4292",
+          "name": "Svoi/Light/Desktop/Account/Profile",
+          "type": "COMPONENT",
+          "x": 1224,
+          "y": 4476,
+          "width": 1040,
+          "height": 137
+        },
+        {
+          "id": "3:4303",
+          "name": "Svoi/Light/Desktop/Account/Devices",
+          "type": "COMPONENT",
+          "x": 848,
+          "y": 3783,
+          "width": 1040,
+          "height": 365
+        },
+        {
+          "id": "3:4325",
+          "name": "Svoi/Light/Desktop/Account/Hint",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 4476,
+          "width": 1040,
+          "height": 86
+        },
+        {
+          "id": "3:4329",
+          "name": "Svoi/Light/Desktop/Customization/Header",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 5864,
+          "width": 1128,
+          "height": 122
+        },
+        {
+          "id": "3:4333",
+          "name": "Svoi/Light/Desktop/Customization/Tabs",
+          "type": "COMPONENT",
+          "x": 2556,
+          "y": 5864,
+          "width": 1040,
+          "height": 54
+        },
+        {
+          "id": "3:4339",
+          "name": "Svoi/Light/Desktop/Customization/Theme",
+          "type": "COMPONENT",
+          "x": 1224,
+          "y": 6348,
+          "width": 1040,
+          "height": 213
+        },
+        {
+          "id": "3:4362",
+          "name": "Svoi/Light/Desktop/Customization/AccentAndGlass",
+          "type": "COMPONENT",
+          "x": 936,
+          "y": 5505,
+          "width": 505,
+          "height": 247
+        },
+        {
+          "id": "3:4377",
+          "name": "Svoi/Light/Desktop/Customization/Wallpaper",
+          "type": "COMPONENT",
+          "x": 2376,
+          "y": 6348,
+          "width": 515,
+          "height": 247
+        },
+        {
+          "id": "3:4394",
+          "name": "Svoi/Light/Desktop/Customization/TextSize",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 6348,
+          "width": 1040,
+          "height": 110
+        },
+        {
+          "id": "3:4403",
+          "name": "Svoi/Light/Desktop/Customization/Notifications",
+          "type": "COMPONENT",
+          "x": 1312,
+          "y": 5864,
+          "width": 515,
+          "height": 372
+        },
+        {
+          "id": "3:4425",
+          "name": "Svoi/Light/Desktop/Customization/Privacy",
+          "type": "COMPONENT",
+          "x": 1939,
+          "y": 5864,
+          "width": 505,
+          "height": 372
+        },
+        {
+          "id": "3:4447",
+          "name": "Svoi/Light/Desktop/Customization/AccountControls",
+          "type": "COMPONENT",
+          "x": 1553,
+          "y": 5505,
+          "width": 1040,
+          "height": 202
+        },
+        {
+          "id": "3:7713",
+          "name": "Svoi/Desktop/Navigation/Sidebar",
+          "type": "COMPONENT",
+          "x": 3180,
+          "y": 2771,
+          "width": 312,
+          "height": 900
+        },
+        {
+          "id": "3:7765",
+          "name": "Svoi/Desktop/Conversation/Header",
+          "type": "COMPONENT",
+          "x": 1808,
+          "y": 1345,
+          "width": 1128,
+          "height": 112
+        },
+        {
+          "id": "3:7775",
+          "name": "Svoi/Desktop/Conversation/Day",
+          "type": "COMPONENT",
+          "x": 936,
+          "y": 1345,
+          "width": 760,
+          "height": 27
+        },
+        {
+          "id": "3:7779",
+          "name": "Svoi/Desktop/Message/Incoming",
+          "type": "COMPONENT",
+          "x": 1624,
+          "y": 2771,
+          "width": 457,
+          "height": 106
+        },
+        {
+          "id": "3:7784",
+          "name": "Svoi/Desktop/Message/Outgoing",
+          "type": "COMPONENT",
+          "x": 2193,
+          "y": 2771,
+          "width": 403,
+          "height": 86
+        },
+        {
+          "id": "3:7788",
+          "name": "Svoi/Desktop/Message/Voice",
+          "type": "COMPONENT",
+          "x": 2708,
+          "y": 2771,
+          "width": 360,
+          "height": 119
+        },
+        {
+          "id": "3:7827",
+          "name": "Svoi/Desktop/People/Circle",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 3783,
+          "width": 276,
+          "height": 581
+        },
+        {
+          "id": "3:7865",
+          "name": "Svoi/Desktop/Conversation/Pin",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 1569,
+          "width": 752,
+          "height": 68
+        },
+        {
+          "id": "3:7870",
+          "name": "Svoi/Desktop/People/Profile",
+          "type": "COMPONENT",
+          "x": 460,
+          "y": 3783,
+          "width": 276,
+          "height": 435
+        },
+        {
+          "id": "3:7884",
+          "name": "Svoi/Desktop/Call/Header",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 857,
+          "width": 1128,
+          "height": 112
+        },
+        {
+          "id": "3:7891",
+          "name": "Svoi/Desktop/Call/Speaker",
+          "type": "COMPONENT",
+          "x": 1308,
+          "y": 853,
+          "width": 690,
+          "height": 376
+        },
+        {
+          "id": "3:7902",
+          "name": "Svoi/Desktop/Call/Guest",
+          "type": "COMPONENT",
+          "x": 2376,
+          "y": 565,
+          "width": 334,
+          "height": 180
+        },
+        {
+          "id": "3:7909",
+          "name": "Svoi/Desktop/Call/You",
+          "type": "COMPONENT",
+          "x": 3266,
+          "y": 857,
+          "width": 334,
+          "height": 180
+        },
+        {
+          "id": "3:7916",
+          "name": "Svoi/Desktop/Call/Toolbar",
+          "type": "COMPONENT",
+          "x": 2114,
+          "y": 857,
+          "width": 1040,
+          "height": 88
+        },
+        {
+          "id": "3:7928",
+          "name": "Svoi/Desktop/Call/Eligibility",
+          "type": "COMPONENT",
+          "x": 1224,
+          "y": 565,
+          "width": 1040,
+          "height": 100
+        },
+        {
+          "id": "3:7931",
+          "name": "Svoi/Desktop/Account/Profile",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 565,
+          "width": 1040,
+          "height": 137
+        },
+        {
+          "id": "3:7942",
+          "name": "Svoi/Desktop/Account/Devices",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 88,
+          "width": 1040,
+          "height": 365
+        },
+        {
+          "id": "2:16046",
+          "name": "Svoi/Brand/PaletteLight",
+          "type": "COMPONENT",
+          "x": 72,
+          "y": 88,
+          "width": 700,
+          "height": 275
+        }
+      ],
+      "screens": [
+        {
+          "id": "3:5242",
+          "name": "Свои / Windows / Light / 01 · Общий чат",
+          "type": "FRAME",
+          "x": 0,
+          "y": 6076,
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "id": "3:5416",
+          "name": "Свои / Windows / Light / 02 · Личная переписка",
+          "type": "FRAME",
+          "x": 1520,
+          "y": 6076,
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "id": "3:5561",
+          "name": "Свои / Windows / Light / 03 · Групповой звонок",
+          "type": "FRAME",
+          "x": 3040,
+          "y": 6076,
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "id": "3:5667",
+          "name": "Свои / Windows / Light / 04 · Профиль и устройства",
+          "type": "FRAME",
+          "x": 0,
+          "y": 7056,
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "id": "3:5767",
+          "name": "Свои / Windows / Light / 05 · Оформление",
+          "type": "FRAME",
+          "x": 1520,
+          "y": 7056,
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "id": "3:5900",
+          "name": "Свои / Windows / Light / 06 · Уведомления и приватность",
+          "type": "FRAME",
+          "x": 3040,
+          "y": 7056,
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "id": "3:6413",
+          "name": "Свои / Android / 01 · Чаты",
+          "type": "FRAME",
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844
+        },
+        {
+          "id": "3:6495",
+          "name": "Свои / Android / 02 · Общий канал",
+          "type": "FRAME",
+          "x": 470,
+          "y": 0,
+          "width": 390,
+          "height": 844
+        },
+        {
+          "id": "3:6573",
+          "name": "Свои / Android / 03 · Личный чат и запись",
+          "type": "FRAME",
+          "x": 940,
+          "y": 0,
+          "width": 390,
+          "height": 844
+        },
+        {
+          "id": "3:6646",
+          "name": "Свои / Android / 04 · Общий аудиозвонок",
+          "type": "FRAME",
+          "x": 1410,
+          "y": 0,
+          "width": 390,
+          "height": 844
+        },
+        {
+          "id": "3:6693",
+          "name": "Свои / Android / 05 · Личный видеозвонок",
+          "type": "FRAME",
+          "x": 1880,
+          "y": 0,
+          "width": 390,
+          "height": 844
+        },
+        {
+          "id": "3:6734",
+          "name": "Свои / Android / 06 · Участники круга",
+          "type": "FRAME",
+          "x": 0,
+          "y": 924,
+          "width": 390,
+          "height": 844
+        },
+        {
+          "id": "3:6818",
+          "name": "Свои / Android / 07 · Мои устройства",
+          "type": "FRAME",
+          "x": 470,
+          "y": 924,
+          "width": 390,
+          "height": 844
+        },
+        {
+          "id": "3:6876",
+          "name": "Свои / Android / 08 · Начало общего звонка",
+          "type": "FRAME",
+          "x": 940,
+          "y": 924,
+          "width": 390,
+          "height": 844
+        },
+        {
+          "id": "3:6926",
+          "name": "Свои / Android / 09 · Оформление",
+          "type": "FRAME",
+          "x": 1410,
+          "y": 924,
+          "width": 390,
+          "height": 844
+        },
+        {
+          "id": "3:7004",
+          "name": "Свои / Android / 10 · Настройки",
+          "type": "FRAME",
+          "x": 1880,
+          "y": 924,
+          "width": 390,
+          "height": 844
+        },
+        {
+          "id": "3:7063",
+          "name": "Свои / Android / Light / 01 · Чаты",
+          "type": "FRAME",
+          "x": 0,
+          "y": 1988,
+          "width": 390,
+          "height": 844
+        },
+        {
+          "id": "3:7145",
+          "name": "Свои / Android / Light / 02 · Общий канал",
+          "type": "FRAME",
+          "x": 470,
+          "y": 1988,
+          "width": 390,
+          "height": 844
+        },
+        {
+          "id": "3:7223",
+          "name": "Свои / Android / Light / 03 · Личный чат и запись",
+          "type": "FRAME",
+          "x": 940,
+          "y": 1988,
+          "width": 390,
+          "height": 844
+        },
+        {
+          "id": "3:7296",
+          "name": "Свои / Android / Light / 04 · Общий аудиозвонок",
+          "type": "FRAME",
+          "x": 1410,
+          "y": 1988,
+          "width": 390,
+          "height": 844
+        },
+        {
+          "id": "3:7343",
+          "name": "Свои / Android / Light / 05 · Личный видеозвонок",
+          "type": "FRAME",
+          "x": 1880,
+          "y": 1988,
+          "width": 390,
+          "height": 844
+        },
+        {
+          "id": "3:7384",
+          "name": "Свои / Android / Light / 06 · Участники круга",
+          "type": "FRAME",
+          "x": 0,
+          "y": 2912,
+          "width": 390,
+          "height": 844
+        },
+        {
+          "id": "3:7468",
+          "name": "Свои / Android / Light / 07 · Мои устройства",
+          "type": "FRAME",
+          "x": 470,
+          "y": 2912,
+          "width": 390,
+          "height": 844
+        },
+        {
+          "id": "3:7526",
+          "name": "Свои / Android / Light / 08 · Начало общего звонка",
+          "type": "FRAME",
+          "x": 940,
+          "y": 2912,
+          "width": 390,
+          "height": 844
+        },
+        {
+          "id": "3:7576",
+          "name": "Свои / Android / Light / 09 · Оформление",
+          "type": "FRAME",
+          "x": 1410,
+          "y": 2912,
+          "width": 390,
+          "height": 844
+        },
+        {
+          "id": "3:7654",
+          "name": "Свои / Android / Light / 10 · Настройки",
+          "type": "FRAME",
+          "x": 1880,
+          "y": 2912,
+          "width": 390,
+          "height": 844
+        },
+        {
+          "id": "3:7964",
+          "name": "Свои / Windows / 01 · Общий чат",
+          "type": "FRAME",
+          "x": 0,
+          "y": 3976,
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "id": "3:8138",
+          "name": "Свои / Windows / 02 · Личная переписка",
+          "type": "FRAME",
+          "x": 1520,
+          "y": 3976,
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "id": "3:8283",
+          "name": "Свои / Windows / 03 · Групповой звонок",
+          "type": "FRAME",
+          "x": 3040,
+          "y": 3976,
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "id": "3:8389",
+          "name": "Свои / Windows / 04 · Профиль и устройства",
+          "type": "FRAME",
+          "x": 0,
+          "y": 4956,
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "id": "3:8489",
+          "name": "Свои / Windows / 05 · Оформление",
+          "type": "FRAME",
+          "x": 1520,
+          "y": 4956,
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "id": "3:8622",
+          "name": "Свои / Windows / 06 · Уведомления и приватность",
+          "type": "FRAME",
+          "x": 3040,
+          "y": 4956,
+          "width": 1440,
+          "height": 900
+        }
+      ],
+      "scenario": {
+        "id": "2:16098",
+        "name": "Свои / Сценарии и принципы",
+        "type": "FRAME",
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 1090
+      },
+      "capabilities": {
+        "commands": [
+          "ping",
+          "inventory",
+          "audit_svoi",
+          "align_svoi",
+          "glass_svoi",
+          "prototype_svoi",
+          "arrange_svoi",
+          "cleanup_svoi_copy",
+          "update_svoi"
+        ],
+        "effects": {
+          "nativeGlass": 272,
+          "backgroundBlur": 0,
+          "gradient": 428
+        },
+        "animation": "native SMART_ANIMATE navigation, 0.30s",
+        "targetedUpdate": {
+          "scope": "known frames/masters or direct master child, optimistic exact expected values",
+          "allowed": [
+            "x",
+            "y",
+            "width",
+            "height",
+            "fill",
+            "textAlignHorizontal",
+            "textAlignVertical",
+            "name (legacy prefix removal only)"
+          ]
+        },
+        "remote": "explicit v10 envelope, explicit activation, technical results only, old jobs ignored"
+      }
+    },
+    "alignment": {
+      "mastersExamined": 144,
+      "screensExamined": 32,
+      "iconPairs": 75,
+      "buttonLabels": 60,
+      "shapeGroups": 4,
+      "textFixesNeeded": 0,
+      "groupFixesNeeded": 0,
+      "textAligned": 0,
+      "groupsAligned": 0,
+      "alreadyAligned": 139,
+      "standaloneAuditCount": 0,
+      "findingsCount": 139,
+      "errorsCount": 0
+    }
+  }
+}
