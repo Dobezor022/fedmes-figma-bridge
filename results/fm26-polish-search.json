@@ -3,14 +3,14 @@
   "jobId": "fm26-polish-search",
   "status": "completed",
   "command": "compose_screen",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 343,
-  "completedAt": "2026-09-19T12:46:14.261Z",
+  "completedAt": "2026-12-29T09:23:52.317Z",
   "output": {
-    "id": "25:9134",
+    "id": "2:9858",
     "name": "FedMes Remote / FedMes 2026 / Android / Search Tabs",
-    "existed": true
+    "instances": 7
   }
 }
