@@ -3,13 +3,13 @@
   "jobId": "sanitize-fm26-chatrow",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 237,
-  "completedAt": "2026-09-19T12:29:04.862Z",
+  "completedAt": "2026-12-29T09:19:36.133Z",
   "output": {
-    "id": "24:7563",
+    "id": "2:7738",
     "name": "FedMes26/ChatRow",
     "existed": true,
     "variants": 36
