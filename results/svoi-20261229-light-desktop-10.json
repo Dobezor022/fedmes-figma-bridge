@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-20261229-light-desktop-10",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 804,
+  "completedAt": "2026-12-29T09:42:57.874Z",
+  "output": {
+    "id": "2:15430",
+    "name": "Svoi/Light/Desktop/People/Profile",
+    "existed": false
+  }
+}
