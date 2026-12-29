@@ -3,13 +3,13 @@
   "jobId": "phase7-screen-selection",
   "status": "completed",
   "command": "compose_screen",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 177,
-  "completedAt": "2026-09-19T12:15:00.834Z",
+  "completedAt": "2026-12-29T09:17:06.188Z",
   "output": {
-    "id": "24:6930",
+    "id": "2:7105",
     "name": "FedMes Remote / Android / Conversation / Selection Mode",
     "instances": 6
   }
