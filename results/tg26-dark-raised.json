@@ -3,13 +3,13 @@
   "jobId": "tg26-dark-raised",
   "status": "completed",
   "command": "upsert_color_token",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 190,
-  "completedAt": "2026-09-19T12:20:05.393Z",
+  "completedAt": "2026-12-29T09:17:35.583Z",
   "output": {
-    "id": "VariableID:18:27",
+    "id": "VariableID:2:141",
     "name": "color/surface/raised"
   }
 }
