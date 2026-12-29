@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-hygiene-mobile-050",
+  "status": "completed",
+  "command": "compose_screen",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 1047,
+  "completedAt": "2026-12-29T10:01:58.477Z",
+  "output": {
+    "id": "3:6734",
+    "name": "FedMes Remote / Свои / Android / 06 · Участники круга",
+    "instances": 11
+  }
+}
