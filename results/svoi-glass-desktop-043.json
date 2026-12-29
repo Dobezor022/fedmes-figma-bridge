@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-desktop-043",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 967,
+  "completedAt": "2026-12-29T09:57:58.080Z",
+  "output": {
+    "id": "3:4248",
+    "name": "Svoi/Light/Desktop/Call/Speaker",
+    "existed": false
+  }
+}
