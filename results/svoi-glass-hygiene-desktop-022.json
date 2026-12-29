@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-hygiene-desktop-022",
+  "status": "completed",
+  "command": "compose_screen",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 1083,
+  "completedAt": "2026-12-29T10:05:52.421Z",
+  "output": {
+    "id": "3:8489",
+    "name": "FedMes Remote / Свои / Windows / 05 · Оформление",
+    "instances": 8
+  }
+}
