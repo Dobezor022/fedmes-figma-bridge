@@ -3,13 +3,13 @@
   "jobId": "tg26-screen-windows-compact",
   "status": "completed",
   "command": "compose_screen",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 415,
-  "completedAt": "2026-09-19T12:58:24.127Z",
+  "completedAt": "2026-12-29T09:27:27.896Z",
   "output": {
-    "id": "26:7214",
+    "id": "2:12576",
     "name": "FedMes Remote / FedMes 2026 / Windows / Telegram Density",
     "instances": 12
   }
