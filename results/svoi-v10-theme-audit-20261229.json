@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "bridgeVersion": 10,
+  "jobId": "svoi-v10-theme-audit-20261229",
+  "status": "completed",
+  "command": "theme_audit_svoi",
+  "targetFileKey": "7Dzad2EPajB2O5sSPKhBnw",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "relay": "google-sheet",
+  "sheetSeq": 1090,
+  "completedAt": "2026-12-29T10:37:32.396Z",
+  "output": {
+    "version": 10.1,
+    "presetCount": 15,
+    "baseMasters": 144,
+    "baseScreens": 32,
+    "themeMasters": 128,
+    "themeScreens": 8,
+    "themeInstances": 142,
+    "nativeGlass": 74,
+    "transitions": 26,
+    "clippedInstances": 0,
+    "screenIdsCount": 8,
+    "screensCount": 8,
+    "complete": true
+  }
+}
