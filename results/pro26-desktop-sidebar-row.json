@@ -3,13 +3,13 @@
   "jobId": "pro26-desktop-sidebar-row",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 422,
-  "completedAt": "2026-09-19T12:58:51.455Z",
+  "completedAt": "2026-12-29T09:27:46.921Z",
   "output": {
-    "id": "26:7572",
+    "id": "2:12789",
     "name": "FedMes26/Desktop/SidebarRow",
     "existed": false,
     "variants": 8
