@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-hygiene-desktop-020",
+  "status": "completed",
+  "command": "compose_screen",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 1081,
+  "completedAt": "2026-12-29T10:05:48.141Z",
+  "output": {
+    "id": "3:8283",
+    "name": "FedMes Remote / Свои / Windows / 03 · Групповой звонок",
+    "instances": 8
+  }
+}
