@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-mobile-078",
+  "status": "completed",
+  "command": "compose_screen",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 906,
+  "completedAt": "2026-12-29T09:52:44.809Z",
+  "output": {
+    "id": "3:2431",
+    "name": "FedMes Remote / Свои / Android / 02 · Общий канал",
+    "instances": 9
+  }
+}
