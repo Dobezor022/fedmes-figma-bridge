@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-20261229-mobile-33",
+  "status": "completed",
+  "command": "compose_screen",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 727,
+  "completedAt": "2026-12-29T09:36:17.482Z",
+  "output": {
+    "id": "2:13525",
+    "name": "FedMes Remote / Свои / Android / 04 · Общий аудиозвонок",
+    "instances": 9
+  }
+}
