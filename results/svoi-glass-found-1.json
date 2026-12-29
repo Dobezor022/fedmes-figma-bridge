@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-found-1",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 820,
+  "completedAt": "2026-12-29T09:47:45.145Z",
+  "output": {
+    "id": "2:16012",
+    "name": "Svoi/Brand/Identity",
+    "existed": false
+  }
+}
