@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-20261229-mobile-15",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 709,
+  "completedAt": "2026-12-29T09:35:40.867Z",
+  "output": {
+    "id": "2:13185",
+    "name": "Svoi/Mobile/Message/Incoming",
+    "existed": false
+  }
+}
