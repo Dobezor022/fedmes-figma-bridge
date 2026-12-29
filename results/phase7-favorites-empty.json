@@ -3,13 +3,13 @@
   "jobId": "phase7-favorites-empty",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 170,
-  "completedAt": "2026-09-19T12:14:43.686Z",
+  "completedAt": "2026-12-29T09:16:46.867Z",
   "output": {
-    "id": "24:6780",
+    "id": "2:6955",
     "name": "Favorites/EmptyState",
     "existed": false,
     "variants": 2
