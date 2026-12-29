@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-20261229-mobile-19",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 713,
+  "completedAt": "2026-12-29T09:35:48.119Z",
+  "output": {
+    "id": "2:13231",
+    "name": "Svoi/Mobile/Composer/Recording",
+    "existed": false
+  }
+}
