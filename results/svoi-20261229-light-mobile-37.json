@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-20261229-light-mobile-37",
+  "status": "completed",
+  "command": "compose_screen",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 794,
+  "completedAt": "2026-12-29T09:41:57.212Z",
+  "output": {
+    "id": "2:15217",
+    "name": "FedMes Remote / Свои / Android / Light / 08 · Начало общего звонка",
+    "instances": 9
+  }
+}
