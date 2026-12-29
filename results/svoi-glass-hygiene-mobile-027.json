@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-hygiene-mobile-027",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 1024,
+  "completedAt": "2026-12-29T10:00:11.186Z",
+  "output": {
+    "id": "3:6249",
+    "name": "Svoi/Light/Mobile/Type/Date",
+    "existed": false
+  }
+}
