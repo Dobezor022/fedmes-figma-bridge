@@ -3,13 +3,13 @@
   "jobId": "strict-device-link",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 337,
-  "completedAt": "2026-09-19T12:45:16.998Z",
+  "completedAt": "2026-12-29T09:23:34.637Z",
   "output": {
-    "id": "24:2712",
+    "id": "2:2888",
     "name": "Security/DeviceLinkApproval",
     "existed": true,
     "variants": 6
