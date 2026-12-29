@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-20261229-found-1",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 687,
+  "completedAt": "2026-12-29T09:33:19.285Z",
+  "output": {
+    "id": "2:12975",
+    "name": "Svoi/Brand/Identity",
+    "existed": false
+  }
+}
