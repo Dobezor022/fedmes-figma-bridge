@@ -3,13 +3,13 @@
   "jobId": "phase3-settings-choice-row",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 69,
-  "completedAt": "2026-09-19T12:05:43.664Z",
+  "completedAt": "2026-12-29T09:12:34.758Z",
   "output": {
-    "id": "24:3176",
+    "id": "2:3351",
     "name": "Settings/ChoiceRow",
     "existed": false,
     "variants": 4
