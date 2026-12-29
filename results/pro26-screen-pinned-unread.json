@@ -3,13 +3,13 @@
   "jobId": "pro26-screen-pinned-unread",
   "status": "completed",
   "command": "compose_screen",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 361,
-  "completedAt": "2026-09-19T12:51:46.314Z",
+  "completedAt": "2026-12-29T09:24:39.711Z",
   "output": {
-    "id": "26:4993",
+    "id": "2:10355",
     "name": "FedMes Remote / FedMes 2026 / Android / Pinned and Unread",
     "instances": 9
   }
