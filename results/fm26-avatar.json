@@ -3,13 +3,13 @@
   "jobId": "fm26-avatar",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 253,
-  "completedAt": "2026-09-19T12:29:48.685Z",
+  "completedAt": "2026-12-29T09:20:19.845Z",
   "output": {
-    "id": "24:8425",
+    "id": "2:8592",
     "name": "FedMes26/Avatar",
     "existed": false,
     "variants": 18
