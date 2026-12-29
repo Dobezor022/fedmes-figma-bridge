@@ -3,13 +3,13 @@
   "jobId": "phase2-drawing-toolbar",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 47,
-  "completedAt": "2026-09-19T12:02:54.769Z",
+  "completedAt": "2026-12-29T09:11:32.238Z",
   "output": {
-    "id": "24:2608",
+    "id": "2:2784",
     "name": "Attachment/DrawingToolbar",
     "existed": false,
     "variants": 2
