@@ -3,13 +3,13 @@
   "jobId": "prod-viewer-photo-001",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 26,
-  "completedAt": "2026-09-19T11:58:10.357Z",
+  "completedAt": "2026-12-29T09:10:39.243Z",
   "output": {
-    "id": "24:2322",
+    "id": "2:2498",
     "name": "Viewer/Photo",
     "existed": false,
     "variants": 2
