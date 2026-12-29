@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-20261229-desktop-08",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 739,
+  "completedAt": "2026-12-29T09:36:41.240Z",
+  "output": {
+    "id": "2:13915",
+    "name": "Svoi/Desktop/People/Circle",
+    "existed": false
+  }
+}
