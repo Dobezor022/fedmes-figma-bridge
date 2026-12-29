@@ -3,13 +3,13 @@
   "jobId": "strict-media-video-controls",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 313,
-  "completedAt": "2026-09-19T12:43:09.703Z",
+  "completedAt": "2026-12-29T09:22:47.327Z",
   "output": {
-    "id": "24:2758",
+    "id": "2:2934",
     "name": "Media/VideoControls",
     "existed": true,
     "variants": 4
