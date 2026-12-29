@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-20261229-light-mobile-36",
+  "status": "completed",
+  "command": "compose_screen",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 793,
+  "completedAt": "2026-12-29T09:41:55.593Z",
+  "output": {
+    "id": "2:15160",
+    "name": "FedMes Remote / Свои / Android / Light / 07 · Мои устройства",
+    "instances": 9
+  }
+}
