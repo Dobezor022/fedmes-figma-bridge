@@ -3,13 +3,13 @@
   "jobId": "strict-selection-toolbar",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 323,
-  "completedAt": "2026-09-19T12:44:09.594Z",
+  "completedAt": "2026-12-29T09:23:07.374Z",
   "output": {
-    "id": "24:6665",
+    "id": "2:6840",
     "name": "Message/SelectionToolbar",
     "existed": true,
     "variants": 2
