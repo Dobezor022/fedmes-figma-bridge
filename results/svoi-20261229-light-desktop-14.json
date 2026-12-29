@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-20261229-light-desktop-14",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 808,
+  "completedAt": "2026-12-29T09:43:47.174Z",
+  "output": {
+    "id": "2:15465",
+    "name": "Svoi/Light/Desktop/Call/You",
+    "existed": false
+  }
+}
