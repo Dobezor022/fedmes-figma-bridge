@@ -3,13 +3,13 @@
   "jobId": "fm26-wallpaper",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 340,
-  "completedAt": "2026-09-19T12:46:09.240Z",
+  "completedAt": "2026-12-29T09:23:41.927Z",
   "output": {
-    "id": "25:9535",
+    "id": "2:9702",
     "name": "FedMes26/Chat/Wallpaper",
     "existed": false,
     "variants": 2
