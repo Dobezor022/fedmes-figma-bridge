@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-20261229-light-desktop-23",
+  "status": "completed",
+  "command": "compose_screen",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 817,
+  "completedAt": "2026-12-29T09:44:27.833Z",
+  "output": {
+    "id": "2:15826",
+    "name": "FedMes Remote / Свои / Windows / Light / 03 · Групповой звонок",
+    "instances": 7
+  }
+}
