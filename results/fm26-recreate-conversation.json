@@ -3,14 +3,14 @@
   "jobId": "fm26-recreate-conversation",
   "status": "completed",
   "command": "compose_screen",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 347,
-  "completedAt": "2026-09-19T12:46:51.891Z",
+  "completedAt": "2026-12-29T09:24:01.868Z",
   "output": {
-    "id": "25:9620",
+    "id": "2:9787",
     "name": "FedMes Remote / FedMes 2026 / Android / Conversation Rich",
-    "instances": 10
+    "existed": true
   }
 }
