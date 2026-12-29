@@ -3,13 +3,13 @@
   "jobId": "phase3-notification-row",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 71,
-  "completedAt": "2026-09-19T12:05:48.629Z",
+  "completedAt": "2026-12-29T09:12:43.193Z",
   "output": {
-    "id": "24:3208",
+    "id": "2:3383",
     "name": "Settings/NotificationRow",
     "existed": false,
     "variants": 4
