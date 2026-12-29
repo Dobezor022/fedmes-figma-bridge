@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-20261229-light-mobile-07",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 764,
+  "completedAt": "2026-12-29T09:39:26.378Z",
+  "output": {
+    "id": "2:14602",
+    "name": "Svoi/Light/Mobile/Type/Note",
+    "existed": false
+  }
+}
