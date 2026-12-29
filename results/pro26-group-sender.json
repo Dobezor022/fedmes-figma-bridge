@@ -3,13 +3,13 @@
   "jobId": "pro26-group-sender",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 404,
-  "completedAt": "2026-09-19T12:57:29.437Z",
+  "completedAt": "2026-12-29T09:26:57.214Z",
   "output": {
-    "id": "26:6605",
+    "id": "2:11967",
     "name": "FedMes26/Message/GroupSender",
     "existed": false,
     "variants": 2
