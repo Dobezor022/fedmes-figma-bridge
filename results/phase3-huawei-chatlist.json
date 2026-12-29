@@ -3,13 +3,13 @@
   "jobId": "phase3-huawei-chatlist",
   "status": "completed",
   "command": "compose_screen",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 74,
-  "completedAt": "2026-09-19T12:05:54.830Z",
+  "completedAt": "2026-12-29T09:12:49.902Z",
   "output": {
-    "id": "24:3229",
+    "id": "2:3404",
     "name": "FedMes Remote / Huawei / Tablet / Chats",
     "instances": 5
   }
