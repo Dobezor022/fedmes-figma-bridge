@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-found-9",
+  "status": "completed",
+  "command": "compose_screen",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 828,
+  "completedAt": "2026-12-29T09:47:59.309Z",
+  "output": {
+    "id": "2:16098",
+    "name": "FedMes Remote / Свои / Сценарии и принципы",
+    "instances": 8
+  }
+}
