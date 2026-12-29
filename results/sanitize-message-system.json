@@ -3,13 +3,13 @@
   "jobId": "sanitize-message-system",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 266,
-  "completedAt": "2026-09-19T12:30:43.011Z",
+  "completedAt": "2026-12-29T09:20:52.397Z",
   "output": {
-    "id": "24:1280",
+    "id": "2:1454",
     "name": "Message/System",
     "existed": true,
     "variants": 2
