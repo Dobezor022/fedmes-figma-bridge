@@ -3,11 +3,11 @@
   "jobId": "pro26-appearance-organize",
   "status": "completed",
   "command": "builder_action",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 439,
-  "completedAt": "2026-09-19T13:00:26.918Z",
+  "completedAt": "2026-12-29T09:28:44.784Z",
   "output": {
     "designSystem": {
       "moved": 0,
@@ -18,108 +18,138 @@
           "height": 520
         },
         "Icons": {
-          "count": 29,
-          "width": 2686,
+          "count": 0,
+          "width": 2600,
           "height": 520
         },
         "Primitives": {
-          "count": 47,
-          "width": 3604,
-          "height": 10996
+          "count": 0,
+          "width": 3400,
+          "height": 520
+        },
+        "Interaction": {
+          "count": 1,
+          "width": 3600,
+          "height": 520
         },
         "Navigation": {
-          "count": 13,
-          "width": 3668,
-          "height": 2108
+          "count": 0,
+          "width": 3600,
+          "height": 520
         },
         "Chat List": {
-          "count": 12,
-          "width": 3630,
-          "height": 4004
+          "count": 0,
+          "width": 3600,
+          "height": 520
         },
         "Messages": {
-          "count": 35,
-          "width": 3884,
-          "height": 6139
+          "count": 0,
+          "width": 3900,
+          "height": 520
         },
         "Composer": {
-          "count": 11,
-          "width": 3400,
-          "height": 1936
+          "count": 0,
+          "width": 3500,
+          "height": 520
         },
         "Attachments": {
-          "count": 6,
-          "width": 3400,
-          "height": 1236
+          "count": 0,
+          "width": 3500,
+          "height": 520
         },
         "Media": {
-          "count": 16,
-          "width": 3800,
-          "height": 2542
+          "count": 0,
+          "width": 4200,
+          "height": 520
         },
         "Settings": {
-          "count": 24,
-          "width": 3694,
-          "height": 3724
+          "count": 4,
+          "width": 3800,
+          "height": 1120
         },
         "Security": {
-          "count": 9,
-          "width": 3676,
-          "height": 2524
+          "count": 0,
+          "width": 3800,
+          "height": 520
+        },
+        "Calls": {
+          "count": 0,
+          "width": 4300,
+          "height": 520
         },
         "Desktop": {
-          "count": 3,
-          "width": 4000,
-          "height": 1356
+          "count": 0,
+          "width": 4300,
+          "height": 520
+        },
+        "Accessibility": {
+          "count": 1,
+          "width": 2800,
+          "height": 520
         }
       },
-      "totalHeight": 27999
+      "totalHeight": 7640
     },
     "productScreens": {
       "moved": 3,
       "sections": {
-        "Android · Core": {
-          "count": 34,
-          "width": 2160,
-          "height": 9036
-        },
-        "Android · Settings": {
-          "count": 4,
-          "width": 2160,
+        "Android · Chats & Search": {
+          "count": 2,
+          "width": 1100,
           "height": 1084
         },
-        "Android · Edge & Auth": {
-          "count": 6,
-          "width": 2160,
-          "height": 2078
+        "Android · Conversation": {
+          "count": 0,
+          "width": 900,
+          "height": 600
         },
-        "Android · Media & Flows": {
-          "count": 18,
-          "width": 2160,
-          "height": 5060
+        "Android · Media": {
+          "count": 0,
+          "width": 900,
+          "height": 600
+        },
+        "Android · Calls": {
+          "count": 0,
+          "width": 900,
+          "height": 600
+        },
+        "Android · Settings": {
+          "count": 2,
+          "width": 1100,
+          "height": 1084
+        },
+        "Android · Security & Auth": {
+          "count": 0,
+          "width": 900,
+          "height": 600
+        },
+        "Android · Edge States": {
+          "count": 1,
+          "width": 900,
+          "height": 1084
         },
         "Huawei Tablet": {
-          "count": 4,
-          "width": 2720,
-          "height": 1990
+          "count": 0,
+          "width": 900,
+          "height": 600
         },
         "Windows Desktop": {
-          "count": 22,
+          "count": 2,
           "width": 3200,
-          "height": 11420
+          "height": 1140
         },
         "Component Atlas": {
-          "count": 6,
-          "width": 5120,
-          "height": 6040
+          "count": 0,
+          "width": 900,
+          "height": 600
         },
         "Legacy Screens": {
-          "count": 9,
-          "width": 4060,
-          "height": 3028
+          "count": 0,
+          "width": 900,
+          "height": 600
         }
       },
-      "totalHeight": 32996,
+      "totalHeight": 7752,
       "legacyHidden": true
     }
   }
