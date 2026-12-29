@@ -3,13 +3,13 @@
   "jobId": "pro26-swipe-reply-hint",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 405,
-  "completedAt": "2026-09-19T12:57:31.785Z",
+  "completedAt": "2026-12-29T09:26:59.882Z",
   "output": {
-    "id": "26:6622",
+    "id": "2:11984",
     "name": "FedMes26/Message/SwipeReplyHint",
     "existed": false,
     "variants": 4
