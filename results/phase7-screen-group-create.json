@@ -3,13 +3,13 @@
   "jobId": "phase7-screen-group-create",
   "status": "completed",
   "command": "compose_screen",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 176,
-  "completedAt": "2026-09-19T12:14:58.821Z",
+  "completedAt": "2026-12-29T09:17:03.887Z",
   "output": {
-    "id": "24:6900",
+    "id": "2:7075",
     "name": "FedMes Remote / Android / Group Create",
     "instances": 3
   }
