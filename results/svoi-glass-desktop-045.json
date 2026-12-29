@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-desktop-045",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 969,
+  "completedAt": "2026-12-29T09:58:01.373Z",
+  "output": {
+    "id": "3:4266",
+    "name": "Svoi/Light/Desktop/Call/You",
+    "existed": false
+  }
+}
