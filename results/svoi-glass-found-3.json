@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-found-3",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 822,
+  "completedAt": "2026-12-29T09:47:48.993Z",
+  "output": {
+    "id": "2:16046",
+    "name": "Svoi/Brand/PaletteLight",
+    "existed": false
+  }
+}
