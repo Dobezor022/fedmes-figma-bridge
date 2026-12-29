@@ -3,13 +3,13 @@
   "jobId": "fm26-composer",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 223,
-  "completedAt": "2026-09-19T12:21:25.304Z",
+  "completedAt": "2026-12-29T09:19:01.230Z",
   "output": {
-    "id": "24:7741",
+    "id": "2:7916",
     "name": "FedMes26/Composer",
     "existed": false,
     "variants": 10
