@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-20261229-light-palette",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 757,
+  "completedAt": "2026-12-29T09:39:14.232Z",
+  "output": {
+    "id": "2:14540",
+    "name": "Svoi/Brand/PaletteLight",
+    "existed": false
+  }
+}
