@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-mobile-057",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 885,
+  "completedAt": "2026-12-29T09:52:02.913Z",
+  "output": {
+    "id": "3:2186",
+    "name": "Svoi/Light/Mobile/Composer/Recording",
+    "existed": false
+  }
+}
