@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-20261229-light-mobile-09",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 766,
+  "completedAt": "2026-12-29T09:39:29.834Z",
+  "output": {
+    "id": "2:14616",
+    "name": "Svoi/Light/Mobile/Row/Online",
+    "existed": false
+  }
+}
