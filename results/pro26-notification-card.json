@@ -3,13 +3,13 @@
   "jobId": "pro26-notification-card",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 391,
-  "completedAt": "2026-09-19T12:54:07.149Z",
+  "completedAt": "2026-12-29T09:26:08.725Z",
   "output": {
-    "id": "26:5962",
+    "id": "2:11324",
     "name": "FedMes26/Settings/NotificationCard",
     "existed": false,
     "variants": 4
