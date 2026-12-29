@@ -3,13 +3,13 @@
   "jobId": "phase2-file-transfer",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 55,
-  "completedAt": "2026-09-19T12:03:15.490Z",
+  "completedAt": "2026-12-29T09:11:58.240Z",
   "output": {
-    "id": "24:2826",
+    "id": "2:3002",
     "name": "Media/FileTransferState",
     "existed": false,
     "variants": 8
