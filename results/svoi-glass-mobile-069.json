@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-mobile-069",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 897,
+  "completedAt": "2026-12-29T09:52:26.013Z",
+  "output": {
+    "id": "3:2261",
+    "name": "Svoi/Light/Mobile/Appearance/ThemeSelector",
+    "existed": false
+  }
+}
