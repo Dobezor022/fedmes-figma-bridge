@@ -3,13 +3,13 @@
   "jobId": "phase7-search-no-results",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 173,
-  "completedAt": "2026-09-19T12:14:51.458Z",
+  "completedAt": "2026-12-29T09:16:57.555Z",
   "output": {
-    "id": "24:6855",
+    "id": "2:7030",
     "name": "Search/NoResults",
     "existed": false,
     "variants": 2
