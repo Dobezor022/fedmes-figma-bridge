@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-hygiene-desktop-011",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 1072,
+  "completedAt": "2026-12-29T10:04:49.332Z",
+  "output": {
+    "id": "3:7891",
+    "name": "Svoi/Desktop/Call/Speaker",
+    "existed": false
+  }
+}
