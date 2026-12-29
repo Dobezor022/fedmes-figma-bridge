@@ -3,14 +3,14 @@
   "jobId": "bootstrap-ping-001",
   "status": "completed",
   "command": "ping",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 1,
-  "completedAt": "2026-09-19T11:52:54.979Z",
+  "completedAt": "2026-12-29T09:09:21.098Z",
   "output": {
     "pong": true,
-    "clientId": "fedmes-mu8avycy-xgfxtpag",
+    "clientId": "fedmes-my8h895a-idb8olsa",
     "fileKey": null
   }
 }
