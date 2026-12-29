@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-20261229-light-desktop-21",
+  "status": "completed",
+  "command": "compose_screen",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 815,
+  "completedAt": "2026-12-29T09:43:58.636Z",
+  "output": {
+    "id": "2:15525",
+    "name": "FedMes Remote / Свои / Windows / Light / 01 · Общий чат",
+    "instances": 9
+  }
+}
