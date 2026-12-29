@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-hygiene-desktop-001",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 1062,
+  "completedAt": "2026-12-29T10:03:49.466Z",
+  "output": {
+    "id": "3:7713",
+    "name": "Svoi/Desktop/Navigation/Sidebar",
+    "existed": false
+  }
+}
