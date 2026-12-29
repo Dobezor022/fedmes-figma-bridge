@@ -3,13 +3,13 @@
   "jobId": "phase2-device-link",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 51,
-  "completedAt": "2026-09-19T12:03:05.564Z",
+  "completedAt": "2026-12-29T09:11:48.058Z",
   "output": {
-    "id": "24:2712",
+    "id": "2:2888",
     "name": "Security/DeviceLinkApproval",
     "existed": false,
     "variants": 6
