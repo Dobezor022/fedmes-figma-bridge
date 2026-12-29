@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-desktop-018",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 942,
+  "completedAt": "2026-12-29T09:55:50.351Z",
+  "output": {
+    "id": "3:3883",
+    "name": "Svoi/Desktop/Account/Header",
+    "existed": false
+  }
+}
