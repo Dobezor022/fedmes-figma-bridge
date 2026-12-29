@@ -3,13 +3,13 @@
   "jobId": "strict-media-progress",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 312,
-  "completedAt": "2026-09-19T12:43:08.199Z",
+  "completedAt": "2026-12-29T09:22:42.747Z",
   "output": {
-    "id": "24:2291",
+    "id": "2:2467",
     "name": "Media/ProgressOverlay",
     "existed": true,
     "variants": 2
