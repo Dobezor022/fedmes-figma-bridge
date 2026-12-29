@@ -3,13 +3,13 @@
   "jobId": "phase5-auth-progress",
   "status": "completed",
   "command": "upsert_component_set",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 88,
-  "completedAt": "2026-09-19T12:07:13.791Z",
+  "completedAt": "2026-12-29T09:13:23.568Z",
   "output": {
-    "id": "24:3794",
+    "id": "2:3969",
     "name": "Auth/ProgressState",
     "existed": false,
     "variants": 6
