@@ -1,0 +1,404 @@
+{
+  "version": 1,
+  "jobId": "svoi-20261229-doc-2",
+  "status": "completed",
+  "command": "inventory",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 694,
+  "completedAt": "2026-12-29T09:34:46.952Z",
+  "output": {
+    "fileKey": null,
+    "pages": [
+      {
+        "id": "0:1",
+        "name": "Page 1"
+      },
+      {
+        "id": "2:12972",
+        "name": "00 Design System"
+      },
+      {
+        "id": "2:12973",
+        "name": "01 Product Screens"
+      }
+    ],
+    "summary": {
+      "componentNodesTotal": 6,
+      "topLevelComponentsTotal": 6,
+      "componentSetsTotal": 0,
+      "fedmes26TopLevel": 0,
+      "callTopLevel": 0,
+      "desktopCallTopLevel": 0,
+      "tabletCallTopLevel": 0,
+      "productScreensTotal": 1,
+      "androidCallScreens": 0
+    },
+    "components": [
+      {
+        "id": "2:12975",
+        "name": "Svoi/Brand/Identity",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:12982",
+        "name": "Svoi/Brand/Palette",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13008",
+        "name": "Svoi/Brand/Type",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13015",
+        "name": "Svoi/Rules/Identity",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13020",
+        "name": "Svoi/Rules/Chat",
+        "type": "COMPONENT"
+      },
+      {
+        "id": "2:13025",
+        "name": "Svoi/Rules/Call",
+        "type": "COMPONENT"
+      }
+    ],
+    "variables": [
+      {
+        "name": "neutral/950",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "neutral/900",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "neutral/850",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "neutral/700",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "neutral/100",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "neutral/400",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "accent/500",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "secure/500",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "danger/500",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "warning/500",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "light/background",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "light/surface",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "light/surfaceSecondary",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "light/border",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "light/text",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "light/muted",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "bubble/outDark",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "bubble/inDark",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "bubble/outLight",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "bubble/inLight",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:117"
+      },
+      {
+        "name": "color/bg/base",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:138"
+      },
+      {
+        "name": "color/surface/base",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:138"
+      },
+      {
+        "name": "color/surface/raised",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:138"
+      },
+      {
+        "name": "color/border/default",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:138"
+      },
+      {
+        "name": "color/text/primary",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:138"
+      },
+      {
+        "name": "color/text/secondary",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:138"
+      },
+      {
+        "name": "color/accent/default",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:138"
+      },
+      {
+        "name": "color/status/secure",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:138"
+      },
+      {
+        "name": "color/status/danger",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:138"
+      },
+      {
+        "name": "color/status/warning",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:138"
+      },
+      {
+        "name": "color/bubble/incoming",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:138"
+      },
+      {
+        "name": "color/bubble/outgoing",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:138"
+      },
+      {
+        "name": "color/bg/base",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:151"
+      },
+      {
+        "name": "color/surface/base",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:151"
+      },
+      {
+        "name": "color/surface/raised",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:151"
+      },
+      {
+        "name": "color/border/default",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:151"
+      },
+      {
+        "name": "color/text/primary",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:151"
+      },
+      {
+        "name": "color/text/secondary",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:151"
+      },
+      {
+        "name": "color/accent/default",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:151"
+      },
+      {
+        "name": "color/status/secure",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:151"
+      },
+      {
+        "name": "color/status/danger",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:151"
+      },
+      {
+        "name": "color/status/warning",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:151"
+      },
+      {
+        "name": "color/bubble/incoming",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:151"
+      },
+      {
+        "name": "color/bubble/outgoing",
+        "type": "COLOR",
+        "collectionId": "VariableCollectionId:2:151"
+      },
+      {
+        "name": "spacing/2xs",
+        "type": "FLOAT",
+        "collectionId": "VariableCollectionId:2:164"
+      },
+      {
+        "name": "spacing/xs",
+        "type": "FLOAT",
+        "collectionId": "VariableCollectionId:2:164"
+      },
+      {
+        "name": "spacing/sm",
+        "type": "FLOAT",
+        "collectionId": "VariableCollectionId:2:164"
+      },
+      {
+        "name": "spacing/md",
+        "type": "FLOAT",
+        "collectionId": "VariableCollectionId:2:164"
+      },
+      {
+        "name": "spacing/lg",
+        "type": "FLOAT",
+        "collectionId": "VariableCollectionId:2:164"
+      },
+      {
+        "name": "radius/component",
+        "type": "FLOAT",
+        "collectionId": "VariableCollectionId:2:164"
+      },
+      {
+        "name": "radius/media",
+        "type": "FLOAT",
+        "collectionId": "VariableCollectionId:2:164"
+      },
+      {
+        "name": "radius/full",
+        "type": "FLOAT",
+        "collectionId": "VariableCollectionId:2:164"
+      },
+      {
+        "name": "stroke/divider",
+        "type": "FLOAT",
+        "collectionId": "VariableCollectionId:2:164"
+      },
+      {
+        "name": "size/rail",
+        "type": "FLOAT",
+        "collectionId": "VariableCollectionId:2:164"
+      },
+      {
+        "name": "size/row",
+        "type": "FLOAT",
+        "collectionId": "VariableCollectionId:2:164"
+      },
+      {
+        "name": "size/touch",
+        "type": "FLOAT",
+        "collectionId": "VariableCollectionId:2:164"
+      }
+    ],
+    "collections": [
+      {
+        "id": "VariableCollectionId:2:117",
+        "name": "FedMes / Primitives",
+        "count": 20,
+        "modes": [
+          "Value"
+        ]
+      },
+      {
+        "id": "VariableCollectionId:2:138",
+        "name": "FedMes / Semantic Dark",
+        "count": 12,
+        "modes": [
+          "Dark"
+        ]
+      },
+      {
+        "id": "VariableCollectionId:2:151",
+        "name": "FedMes / Semantic Light",
+        "count": 12,
+        "modes": [
+          "Light"
+        ]
+      },
+      {
+        "id": "VariableCollectionId:2:164",
+        "name": "FedMes / Metrics",
+        "count": 12,
+        "modes": [
+          "Value"
+        ]
+      }
+    ],
+    "textStyles": [
+      "FedMes/Display/22",
+      "FedMes/Title/19",
+      "FedMes/Body/14",
+      "FedMes/Body Strong/14",
+      "FedMes/Action/13",
+      "FedMes/Caption/11"
+    ],
+    "screens": [
+      {
+        "id": "2:13030",
+        "name": "FedMes Remote / Свои / Сценарии и принципы",
+        "width": 1400,
+        "height": 755,
+        "section": null
+      }
+    ]
+  }
+}
