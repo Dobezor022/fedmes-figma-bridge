@@ -3,14 +3,14 @@
   "jobId": "fm26-organize-polished",
   "status": "completed",
   "command": "builder_action",
-  "clientId": "fedmes-mu8avycy-xgfxtpag",
+  "clientId": "fedmes-my8h895a-idb8olsa",
   "fileKey": null,
   "relay": "google-sheet",
   "sheetSeq": 345,
-  "completedAt": "2026-09-19T12:46:20.566Z",
+  "completedAt": "2026-12-29T09:23:58.257Z",
   "output": {
     "designSystem": {
-      "moved": 4,
+      "moved": 1,
       "sections": {
         "Foundations": {
           "count": 0,
@@ -23,9 +23,14 @@
           "height": 520
         },
         "Primitives": {
-          "count": 29,
-          "width": 3670,
-          "height": 6182
+          "count": 13,
+          "width": 3400,
+          "height": 1884
+        },
+        "Interaction": {
+          "count": 5,
+          "width": 3604,
+          "height": 2606
         },
         "Navigation": {
           "count": 12,
@@ -33,75 +38,100 @@
           "height": 2130
         },
         "Chat List": {
-          "count": 11,
-          "width": 3630,
-          "height": 3168
+          "count": 17,
+          "width": 3694,
+          "height": 4042
         },
         "Messages": {
-          "count": 28,
-          "width": 3800,
+          "count": 29,
+          "width": 4002,
           "height": 5011
         },
         "Composer": {
           "count": 8,
-          "width": 3400,
+          "width": 3500,
           "height": 1580
         },
         "Attachments": {
-          "count": 6,
-          "width": 3400,
+          "count": 7,
+          "width": 3500,
           "height": 1236
         },
         "Media": {
-          "count": 16,
-          "width": 3800,
-          "height": 2542
+          "count": 19,
+          "width": 4200,
+          "height": 2570
         },
         "Settings": {
           "count": 15,
-          "width": 3674,
+          "width": 3800,
           "height": 1964
         },
         "Security": {
           "count": 9,
-          "width": 3676,
-          "height": 2524
+          "width": 3800,
+          "height": 2416
+        },
+        "Calls": {
+          "count": 0,
+          "width": 4300,
+          "height": 520
         },
         "Desktop": {
           "count": 3,
-          "width": 4000,
+          "width": 4300,
           "height": 1356
+        },
+        "Accessibility": {
+          "count": 0,
+          "width": 2800,
+          "height": 520
         }
       },
-      "totalHeight": 20519
+      "totalHeight": 21921
     },
     "productScreens": {
-      "moved": 2,
+      "moved": 6,
       "sections": {
-        "Android · Core": {
-          "count": 12,
+        "Android · Chats & Search": {
+          "count": 9,
           "width": 2160,
           "height": 3072
         },
-        "Android · Settings": {
-          "count": 4,
-          "width": 2160,
-          "height": 1084
-        },
-        "Android · Edge & Auth": {
-          "count": 5,
-          "width": 2160,
-          "height": 2078
-        },
-        "Android · Media & Flows": {
+        "Android · Conversation": {
           "count": 13,
           "width": 2160,
           "height": 4066
         },
+        "Android · Media": {
+          "count": 7,
+          "width": 2160,
+          "height": 2078
+        },
+        "Android · Calls": {
+          "count": 0,
+          "width": 900,
+          "height": 600
+        },
+        "Android · Settings": {
+          "count": 5,
+          "width": 2160,
+          "height": 2078
+        },
+        "Android · Security & Auth": {
+          "count": 2,
+          "width": 1100,
+          "height": 1084
+        },
+        "Android · Edge States": {
+          "count": 2,
+          "width": 1100,
+          "height": 1084
+        },
         "Huawei Tablet": {
-          "count": 4,
+          "count": 6,
           "width": 2720,
-          "height": 1990
+          "height": 2940
         },
         "Windows Desktop": {
           "count": 15,
@@ -114,12 +144,12 @@
           "height": 6040
         },
         "Legacy Screens": {
-          "count": 7,
-          "width": 2440,
-          "height": 3028
+          "count": 5,
+          "width": 1630,
+          "height": 2078
         }
       },
-      "totalHeight": 22888,
+      "totalHeight": 25776,
       "legacyHidden": true
     }
   }
