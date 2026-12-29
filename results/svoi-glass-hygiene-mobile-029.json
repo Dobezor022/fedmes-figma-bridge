@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-hygiene-mobile-029",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 1026,
+  "completedAt": "2026-12-29T10:00:14.706Z",
+  "output": {
+    "id": "3:6255",
+    "name": "Svoi/Light/Mobile/Hero/Circle",
+    "existed": false
+  }
+}
