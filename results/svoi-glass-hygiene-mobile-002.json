@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-hygiene-mobile-002",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 999,
+  "completedAt": "2026-12-29T09:59:17.482Z",
+  "output": {
+    "id": "3:6035",
+    "name": "Svoi/Mobile/Header/Brand",
+    "existed": false
+  }
+}
