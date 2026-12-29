@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "jobId": "svoi-glass-desktop-033",
+  "status": "completed",
+  "command": "upsert_component",
+  "clientId": "fedmes-my8h895a-idb8olsa",
+  "fileKey": null,
+  "relay": "google-sheet",
+  "sheetSeq": 957,
+  "completedAt": "2026-12-29T09:56:58.075Z",
+  "output": {
+    "id": "3:4112",
+    "name": "Svoi/Light/Desktop/Conversation/Header",
+    "existed": false
+  }
+}
